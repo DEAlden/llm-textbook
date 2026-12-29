@@ -4,7 +4,7 @@ title: "大语言模型　原理、推导与实践"
 authors:
   - name: "DEAlden"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 url: "https://github.com/DEAlden/llm-textbook"
 repository-code: "https://github.com/DEAlden/llm-textbook"
 license:

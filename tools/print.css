@@ -41,3 +41,13 @@ pre{line-height:1.47;font-size:.82em}blockquote{margin:.9em 0;padding:.58em .85e
 #appG-2 table td:first-child,#appG-2 table th:first-child{white-space:nowrap}
 #c20-9 table td:nth-child(-n+2),#c20-9 table th:nth-child(-n+2),#c20-1 table td:first-child,#c20-1 table th:first-child{white-space:nowrap}
 .pagebody p:has(.endmark):has(.katex ~ .endmark),.pagebody p:has(.endmark ~ .endmark){text-align:left}
+/* 数学短语和文件名不宜由两端对齐拉开前后汉字间距。 */
+.pagebody p:has(.katex),.pagebody p:has(code){text-align:left}
+td,th{text-wrap:balance;word-break:normal}
+#c20-5 th:nth-child(2),#c18-8 th:nth-child(4),#c09-7 td:first-child,
+#appB-1 td:first-child,#c19-6 th,#c19-6 td:first-child{white-space:nowrap}
+#c18-8 td,#c18-8 th,#c19-6 th,#c19-6 td{padding-inline:.4em}
+#c18-8 th:nth-child(2){min-width:5.8em}
+#c19-4 td:first-child a{overflow-wrap:normal;word-break:keep-all}
+#c18-8 table{font-size:.79em}#c18-8 td:first-child,#c18-8 td:nth-child(2){white-space:nowrap}
+#c18-8 th:nth-child(5){min-width:5em}

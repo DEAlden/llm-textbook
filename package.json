@@ -1,6 +1,6 @@
 {
   "name": "llm-textbook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "为教材预先排版公式，生成完全离线的阅读文件",
   "dependencies": {"katex": "0.16.22"}
