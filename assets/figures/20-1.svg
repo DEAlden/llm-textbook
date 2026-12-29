@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 363" width="960" height="363"><title>同题的五条对照路径</title>
+<rect width="960" height="363" fill="#FAF9F4" rx="12"/>
+<text x="49" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">1</text>
+<rect x="89" y="28" width="207" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="59.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="199">不提供材料</text>
+<path d="M303 52 L348 52" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.356 57.541 L354 52 L343.356 46.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366" y="28" width="271" height="48" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="501.5" y="59.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="263">模型自由生成</text>
+<path d="M650 52 L701 52" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 57.541 L707 52 L696.356 46.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="720" y="28" width="209" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="59.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="201">仅判定日期</text>
+<text x="49" y="123.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">2</text>
+<rect x="89" y="92" width="207" height="48" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="123.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="199">只查正文</text>
+<path d="M303 116 L348 116" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.356 121.541 L354 116 L343.356 110.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366" y="92" width="271" height="48" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="501.5" y="123.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="263">模型自由生成</text>
+<path d="M650 116 L701 116" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 121.541 L707 116 L696.356 110.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="720" y="92" width="209" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="123.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="201">判定日期和证据</text>
+<text x="49" y="187.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">3</text>
+<rect x="89" y="156" width="207" height="48" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="187.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="199">先限定年度</text>
+<path d="M303 180 L348 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.356 185.541 L354 180 L343.356 174.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366" y="156" width="271" height="48" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="501.5" y="187.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="263">模型自由生成</text>
+<path d="M650 180 L701 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 185.541 L707 180 L696.356 174.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="720" y="156" width="209" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="187.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="201">判定日期和证据</text>
+<text x="49" y="251.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">4</text>
+<rect x="89" y="220" width="207" height="48" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="251.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="199">先限定年度</text>
+<path d="M303 244 L348 244" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.356 249.541 L354 244 L343.356 238.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366" y="220" width="271" height="48" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="501.5" y="251.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="263">模型比较两个日期</text>
+<path d="M650 244 L701 244" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 249.541 L707 244 L696.356 238.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="720" y="220" width="209" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="251.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="201">判定日期和证据</text>
+<text x="49" y="315.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">5</text>
+<rect x="89" y="284" width="207" height="48" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="315.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="199">先限定年度</text>
+<path d="M303 308 L348 308" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.356 313.541 L354 308 L343.356 302.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366" y="284" width="271" height="48" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="501.5" y="315.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="263">按起止条件选日期</text>
+<path d="M650 308 L701 308" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 313.541 L707 308 L696.356 302.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="720" y="284" width="209" height="48" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="315.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="201">判定日期和证据</text>
+</svg>

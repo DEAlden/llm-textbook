@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 282" width="960" height="282"><title>集合质量和类别选择</title>
+<rect width="960" height="282" fill="#FAF9F4" rx="12"/>
+<text x="95" y="60.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">初始</text>
+<rect x="198" y="28" width="6.18" height="50" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="205.18" y="28" width="20.54" height="50" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="226.72" y="28" width="688.28" height="50" rx="2" fill="#D9E0E3" stroke="none" stroke-width="1.5"/>
+<text x="571.36" y="61.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">其他   0.96</text>
+<text x="95" y="133.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">增加合法概率</text>
+<rect x="198" y="101" width="171.32" height="50" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="284.16" y="134.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF">A   0.24</text>
+<rect x="370.32" y="101" width="515.96" height="50" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="628.8" y="134.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF">B   0.72</text>
+<rect x="887.28" y="101" width="27.72" height="50" rx="2" fill="#D9E0E3" stroke="none" stroke-width="1.5"/>
+<text x="95" y="206.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">改变两项比值</text>
+<rect x="198" y="174" width="515.96" height="50" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="456.48" y="207.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF">A   0.72</text>
+<rect x="714.96" y="174" width="171.32" height="50" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="801.12" y="207.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF">B   0.24</text>
+<rect x="887.28" y="174" width="27.72" height="50" rx="2" fill="#D9E0E3" stroke="none" stroke-width="1.5"/>
+<text x="472" y="256.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">初始分布中 A 占 0.01，B 占 0.03</text>
+</svg>

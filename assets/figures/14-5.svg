@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 320" width="960" height="320"><title>首次失败与剩余样本</title>
+<rect width="960" height="320" fill="#FAF9F4" rx="12"/>
+<text x="34" y="51.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">开始</text>
+<rect x="195" y="23" width="625" height="40" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="782" y="50.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#FFFFFF">100</text>
+<text x="34" y="108.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">报名条文</text>
+<rect x="195" y="80" width="562.5" height="40" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="719.5" y="107.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#FFFFFF">90</text>
+<rect x="757.5" y="80" width="62.5" height="40" rx="2" fill="#D7E0E1" stroke="none" stroke-width="1.5"/>
+<text x="788.75" y="107.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">10</text>
+<text x="34" y="165.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">初试条文</text>
+<rect x="195" y="137" width="506.25" height="40" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="663.25" y="164.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#FFFFFF">81</text>
+<rect x="701.25" y="137" width="56.25" height="40" rx="2" fill="#D7E0E1" stroke="none" stroke-width="1.5"/>
+<text x="729.375" y="164.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">9</text>
+<text x="34" y="222.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">日期运算</text>
+<rect x="195" y="194" width="506.25" height="40" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="663.25" y="221.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#FFFFFF">81</text>
+<text x="34" y="279.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">呈现结果</text>
+<rect x="195" y="251" width="450" height="40" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="607" y="278.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#FFFFFF">72</text>
+<rect x="645" y="251" width="56.25" height="40" rx="2" fill="#D7E0E1" stroke="none" stroke-width="1.5"/>
+<text x="673.125" y="278.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">9</text>
+</svg>

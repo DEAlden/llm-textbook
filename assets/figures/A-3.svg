@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 275" width="960" height="275"><title>共享变量的两路导数</title>
+<rect width="960" height="275" fill="#FAF9F4" rx="12"/>
+<rect x="22" y="111" width="136" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="90" y="147.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="128">w = 2</text>
+<rect x="780" y="111" width="156" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="858" y="147.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="148">L = 18</text>
+<rect x="354" y="19" width="214" height="59" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="461" y="56.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="206">a = 3w = 6</text>
+<path d="M169 136 L340.664 47.743" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M339.068 54.795 L346 45 L334 44.939 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M578 45 L766.568 133.452" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M760.01 136.497 L772 136 L764.717 126.463 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="256" y="139.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">乘 3</text>
+<text x="663" y="139.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">乘 3</text>
+<rect x="354" y="184" width="214" height="59" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="461" y="221.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="206">b = w + 1 = 3</text>
+<path d="M169 136 L340.464 207.686" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M334.042 211.007 L346 210 L338.317 200.782 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M578 210 L766.394 138.138" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M764.03 144.971 L772 136 L760.08 134.616 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="256" y="222.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">乘 1</text>
+<text x="663" y="222.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">乘 6</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 337" width="960" height="337"><title>旋转位置与相对距离</title>
+<rect width="960" height="337" fill="#FAF9F4" rx="12"/>
+<circle cx="229" cy="177" r="102" fill="none" stroke="#B5C7C9" stroke-width="2"/>
+<path d="M110 177 L348 177" fill="none" stroke="#B5C7C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M229 59 L229 295" fill="none" stroke="#B5C7C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M229 177 L312.138 129" fill="none" stroke="#006F71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M310.887 136.121 L317.335 126 L305.346 126.523 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="345.047" y="119.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">位置 1</text>
+<path d="M229 177 L229 81" fill="none" stroke="#B34812" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M234.541 85.644 L229 75 L223.459 85.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="229" y="54.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">位置 3</text>
+<path d="M263.641 157 L262.773 155.567 L261.846 154.171 L260.861 152.816 L259.821 151.503 L258.726 150.235 L257.579 149.013 L256.382 147.841 L255.137 146.72 L253.846 145.652 L252.511 144.639 L251.136 143.683 L249.721 142.785 L248.27 141.948 L246.785 141.172 L245.269 140.458 L243.725 139.809 L242.155 139.225 L240.561 138.707 L238.948 138.257 L237.316 137.874 L235.671 137.56 L234.013 137.315 L232.347 137.14 L230.675 137.035 L229 137" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="229" y="319.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">夹角 60°，内积 0.5</text>
+<circle cx="710" cy="177" r="102" fill="none" stroke="#B5C7C9" stroke-width="2"/>
+<path d="M591 177 L829 177" fill="none" stroke="#B5C7C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M710 59 L710 295" fill="none" stroke="#B5C7C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M710 177 L662 93.862" fill="none" stroke="#006F71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M669.121 95.113 L659 88.665 L659.523 100.654 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="643" y="72.117" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">位置 4</text>
+<path d="M710 177 L614 177" fill="none" stroke="#B34812" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M618.644 171.459 L608 177 L618.644 182.541 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="576" y="184.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">位置 6</text>
+<path d="M690 142.359 L688.567 143.227 L687.171 144.154 L685.816 145.139 L684.503 146.179 L683.235 147.274 L682.013 148.421 L680.841 149.618 L679.72 150.863 L678.652 152.154 L677.639 153.489 L676.683 154.864 L675.785 156.279 L674.948 157.73 L674.172 159.215 L673.458 160.731 L672.809 162.275 L672.225 163.845 L671.707 165.439 L671.257 167.052 L670.874 168.684 L670.56 170.329 L670.315 171.987 L670.14 173.653 L670.035 175.325 L670 177" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="710" y="319.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">夹角 60°，内积 0.5</text>
+<path d="M466 41 L466 292" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

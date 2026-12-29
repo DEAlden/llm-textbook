@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 262" width="960" height="262"><title>掩码与标签左移</title>
+<rect width="960" height="262" fill="#FAF9F4" rx="12"/>
+<text x="80" y="63.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">输入</text>
+<text x="80" y="140.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">预测目标</text>
+<text x="80" y="217.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">是否计分</text>
+<rect x="164" y="27" width="178" height="53" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="253" y="61.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="170">用户标记</text>
+<path d="M252 83 L252 94.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M247.844 91.017 L252 99 L256.156 91.017 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="164" y="105" width="178" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="253" y="139.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="170">问题</text>
+<text x="252" y="215.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A">否</text>
+<rect x="357" y="27" width="178" height="53" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="446" y="61.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="170">问题</text>
+<path d="M445 83 L445 94.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M440.844 91.017 L445 99 L449.156 91.017 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="357" y="105" width="178" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="446" y="139.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="170">助手标记</text>
+<text x="445" y="215.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A">否</text>
+<rect x="550" y="27" width="178" height="53" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="639" y="61.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="170">助手标记</text>
+<path d="M638 83 L638 94.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M633.844 91.017 L638 99 L642.156 91.017 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="550" y="105" width="178" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="639" y="139.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="170">答案</text>
+<text x="638" y="215.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71">是</text>
+<rect x="743" y="27" width="178" height="53" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="832" y="61.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="170">答案</text>
+<path d="M831 83 L831 94.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M826.844 91.017 L831 99 L835.156 91.017 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="743" y="105" width="178" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="832" y="139.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="170">结束</text>
+<text x="831" y="215.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71">是</text>
+</svg>

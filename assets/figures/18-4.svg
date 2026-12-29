@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 301" width="960" height="301"><title>显式存储和递推状态</title>
+<rect width="960" height="301" fill="#FAF9F4" rx="12"/>
+<text x="220" y="42.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">保留每个位置</text>
+<text x="718" y="42.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">合并成固定形状</text>
+<text x="69" y="97.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<rect x="105" y="69" width="140" height="42" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175" y="97.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="132">键</text>
+<rect x="260" y="69" width="145" height="42" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="97.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">值</text>
+<text x="69" y="151.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">2</text>
+<rect x="105" y="123" width="140" height="42" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175" y="151.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="132">键</text>
+<rect x="260" y="123" width="145" height="42" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="151.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">值</text>
+<text x="69" y="205.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">3</text>
+<rect x="105" y="177" width="140" height="42" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175" y="205.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="132">键</text>
+<rect x="260" y="177" width="145" height="42" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="205.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">值</text>
+<text x="69" y="259.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">4</text>
+<rect x="105" y="231" width="140" height="42" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175" y="259.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="132">键</text>
+<rect x="260" y="231" width="145" height="42" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="259.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">值</text>
+<path d="M424 172 L533 172" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M528.356 177.541 L539 172 L528.356 166.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="481" y="142.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">累加</text>
+<rect x="580" y="70" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="113" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="156" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="199" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="828" y="70" width="40" height="38" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<rect x="625" y="70" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="625" y="113" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="625" y="156" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="625" y="199" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="828" y="113" width="40" height="38" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="70" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="113" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="156" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="199" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="828" y="156" width="40" height="38" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<rect x="715" y="70" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="715" y="113" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="715" y="156" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="715" y="199" width="40" height="38" rx="4" fill="#E4ECFB" stroke="none" stroke-width="1.5"/>
+<rect x="828" y="199" width="40" height="38" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<text x="668" y="274.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#365DA3">外积之和</text>
+<text x="850" y="274.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">键之和</text>
+</svg>

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "引用本教材时，请同时注明版本。引用外部研究时，请使用对应原文。"
+title: "大语言模型　原理、推导与实践"
+authors:
+  - name: "DEAlden"
+type: software
+version: "1.0.0"
+url: "https://github.com/DEAlden/llm-textbook"
+repository-code: "https://github.com/DEAlden/llm-textbook"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+preferred-citation:
+  type: book
+  title: "大语言模型　原理、推导与实践"
+  authors:
+    - name: "DEAlden"
+  year: 2026
+  edition: "2026 年版"
+  publisher:
+    name: "DEAlden"
+  url: "https://github.com/DEAlden/llm-textbook"

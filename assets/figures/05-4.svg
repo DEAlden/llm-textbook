@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 294" width="960" height="294"><title>掩码和逐行归一化</title>
+<rect width="960" height="294" fill="#FAF9F4" rx="12"/>
+<text x="145" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">分数 S</text>
+<text x="25" y="134.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">1</text>
+<text x="76" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">1</text>
+<rect x="39" y="98" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="74" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<text x="150" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">2</text>
+<rect x="113" y="98" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="148" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<text x="224" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">3</text>
+<rect x="187" y="98" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="222" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">−1</text>
+<text x="25" y="192.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">2</text>
+<rect x="39" y="156" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="74" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<rect x="113" y="156" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="148" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<rect x="187" y="156" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="222" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<text x="25" y="250.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">3</text>
+<rect x="39" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="74" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<rect x="113" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="148" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<rect x="187" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="222" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">−1</text>
+<path d="M271 178 L340 178" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M335.356 183.541 L346 178 L335.356 172.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="479" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">加掩码</text>
+<text x="410" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">1</text>
+<rect x="373" y="98" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="408" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<text x="484" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">2</text>
+<rect x="447" y="98" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="482" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="62">屏蔽</text>
+<text x="558" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">3</text>
+<rect x="521" y="98" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="556" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="62">屏蔽</text>
+<rect x="373" y="156" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="408" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<rect x="447" y="156" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="482" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<rect x="521" y="156" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="556" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="62">屏蔽</text>
+<rect x="373" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="408" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">1</text>
+<rect x="447" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="482" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">0</text>
+<rect x="521" y="214" width="70" height="54" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="556" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71" data-w="62">−1</text>
+<path d="M605 178 L674 178" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M669.356 183.541 L680 178 L669.356 172.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="811" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">权重 A</text>
+<text x="742" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">1</text>
+<rect x="705" y="98" width="70" height="54" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="740" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#FFFFFF" data-w="62">1</text>
+<text x="816" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">2</text>
+<rect x="779" y="98" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="814" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#536773" data-w="62">0</text>
+<text x="890" y="82.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="73">3</text>
+<rect x="853" y="98" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="888" y="132.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#536773" data-w="62">0</text>
+<rect x="705" y="156" width="70" height="54" rx="4" fill="#ADD2CF" stroke="none" stroke-width="1.6"/>
+<text x="740" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#123345" data-w="62">.269</text>
+<rect x="779" y="156" width="70" height="54" rx="4" fill="#409394" stroke="none" stroke-width="1.6"/>
+<text x="814" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#FFFFFF" data-w="62">.731</text>
+<rect x="853" y="156" width="70" height="54" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="888" y="190.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#536773" data-w="62">0</text>
+<rect x="705" y="214" width="70" height="54" rx="4" fill="#4F9C9C" stroke="none" stroke-width="1.6"/>
+<text x="740" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#FFFFFF" data-w="62">.665</text>
+<rect x="779" y="214" width="70" height="54" rx="4" fill="#B3D5D2" stroke="none" stroke-width="1.6"/>
+<text x="814" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#123345" data-w="62">.245</text>
+<rect x="853" y="214" width="70" height="54" rx="4" fill="#D8EAE6" stroke="none" stroke-width="1.6"/>
+<text x="888" y="248.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#123345" data-w="62">.090</text>
+</svg>

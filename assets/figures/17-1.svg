@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 261" width="960" height="261"><title>预填充和增量解码</title>
+<rect width="960" height="261" fill="#FAF9F4" rx="12"/>
+<rect x="43" y="35" width="352" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="219" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="344">预填充</text>
+<rect x="43" y="125" width="80" height="50" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="83" y="158.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="72">x₁</text>
+<rect x="132" y="125" width="80" height="50" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="172" y="158.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="72">x₂</text>
+<rect x="221" y="125" width="80" height="50" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="261" y="158.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="72">x₃</text>
+<rect x="310" y="125" width="80" height="50" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="350" y="158.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="72">x₄</text>
+<path d="M401 63 L435 63" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M430.356 68.541 L441 63 L430.356 57.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M219 181 L219 198" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M213.459 193.356 L219 204 L224.541 193.356 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="219" y="238.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#B34812">选出 y₁</text>
+<rect x="453" y="35" width="214" height="56" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="560" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="206">解码一步</text>
+<rect x="453" y="125" width="214" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="560" y="158.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="206">读入 y₁</text>
+<path d="M673 63 L707 63" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M702.356 68.541 L713 63 L702.356 57.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M560 181 L560 198" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M554.459 193.356 L560 204 L565.541 193.356 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="560" y="238.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#B34812">选出 y₂</text>
+<rect x="718" y="35" width="198" height="56" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="817" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="190">再解码一步</text>
+<rect x="718" y="125" width="198" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="817" y="158.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="190">读入 y₂</text>
+<path d="M817 181 L817 198" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M811.459 193.356 L817 204 L822.541 193.356 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="817" y="238.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#B34812">选出 y₃</text>
+</svg>

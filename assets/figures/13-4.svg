@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 286" width="960" height="286"><title>向量检索与联合重排</title>
+<rect width="960" height="286" fill="#FAF9F4" rx="12"/>
+<rect x="27" y="28" width="127" height="56" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="90.5" y="64.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="119">查询</text>
+<rect x="27" y="192" width="127" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="90.5" y="228.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="119">资料库</text>
+<path d="M163 56 L208 56" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M203.356 61.541 L214 56 L203.356 50.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="222" y="28" width="154" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="299" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="146">查询编码</text>
+<path d="M386 56 L474.057 116.599" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M467.09 118.531 L479 120 L473.373 109.401 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M163 220 L208 220" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M203.356 225.541 L214 220 L203.356 214.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="222" y="192" width="154" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="299" y="228.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="146">文档编码</text>
+<path d="M386 220 L474.057 159.401" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M473.373 166.599 L479 156 L467.09 157.469 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="489" y="90" width="130" height="97" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="554" y="131.54" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="122">向量</text>
+<text x="554" y="162.26" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="122">相似度</text>
+<path d="M626 138 L701 138" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M696.356 143.541 L707 138 L696.356 132.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="717" y="93" width="205" height="90" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="819.5" y="131.04" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="197">问题与候选</text>
+<text x="819.5" y="161.76" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="197">联合重排</text>
+<path d="M94 22 V12 H821 V65" fill="none" stroke="#365DA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M821 59 L821 79" fill="none" stroke="#365DA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M815.459 74.356 L821 85 L826.541 74.356 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="663" y="111" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">候选</text>
+<text x="576" y="241.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">文档向量可预先算好</text>
+</svg>

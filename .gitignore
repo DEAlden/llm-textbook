@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.part
+*.pt
+*.safetensors
+.cache/
+node_modules/
+tmp/
+build/

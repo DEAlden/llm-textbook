@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>招生年度和初试日期的对应关系</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="153" y="42.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">材料标题中的招生年度</text>
+<text x="499" y="42.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">条文中的初试日期</text>
+<text x="820" y="42.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">初试首日</text>
+<rect x="47" y="78" width="205" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="149.5" y="114.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="197">2026 年</text>
+<path d="M269 104 L309 104" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M304.356 109.541 L315 104 L304.356 98.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="331" y="78" width="335" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="498.5" y="113.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="327">2025 年 12 月 20 至 21 日</text>
+<path d="M674 104 L710 104" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M705.356 109.541 L716 104 L705.356 98.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="729" y="78" width="191" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="113.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="183">2025-12-20</text>
+<rect x="47" y="172" width="205" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="149.5" y="208.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="197">2027 年</text>
+<path d="M269 198 L309 198" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M304.356 203.541 L315 198 L304.356 192.459 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="331" y="172" width="335" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="498.5" y="207.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="327">2026 年 12 月 19 至 20 日</text>
+<path d="M674 198 L710 198" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M705.356 203.541 L716 198 L705.356 192.459 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="729" y="172" width="191" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="207.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="183">2026-12-19</text>
+<text x="482" y="261.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">两行都有“2026”，它们指向不同的时间概念。</text>
+</svg>

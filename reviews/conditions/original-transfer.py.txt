@@ -1,0 +1,96 @@
+"""第 20 章。先确定流程，再给定其他四份原文的节选与独立日期标签。"""
+from pathlib import Path
+import argparse
+import json
+import csv
+from retrieval import ROOT, retrieve, interval, FIELDS
+from grounded import prompt, SYSTEM, valid_day
+
+
+def load_data():
+    docs = []
+    for d in json.loads((ROOT/'archive.json').read_text(encoding='utf-8')):
+        for k in FIELDS:
+            if k not in d:
+                continue
+            docs.append(dict(year=d['year'],field=k,text=d[k],url=d['url'],
+                             article=d['exam_article' if k=='exam' else 'enroll_article'],
+                             id=str(d['year'])+'-'+k))
+    with (ROOT/'archive.tsv').open(encoding='utf-8') as f:
+        labels=list(csv.DictReader(f, delimiter='\t'))
+    return docs, labels
+
+
+def generate(local):
+    from real import load, answer, MODEL, REVISION
+    from choose import choose
+    tok, model = load(local)
+    docs, questions=load_data()
+    rows=[]
+    for e in questions:
+        question=e['query']
+        row = {'query':question}
+        for method in ('none','text','year'):
+            ranked=[] if method=='none' else retrieve(question,method,docs)
+            doc=ranked[0] if ranked else None
+            rec=answer(tok,model,prompt(question,doc),system=SYSTEM,limit=24)
+            rec['selected']=doc['id'] if doc else None
+            row[method]=rec
+        dated = None
+        if doc:
+            try:
+                opts=[d.isoformat() for d in interval(doc['text'])]
+                messages=[{'role':'system','content':SYSTEM},
+                          {'role':'user','content':prompt(question,doc)}]
+                dated=choose(tok,model,messages,opts)
+            except (ValueError, AssertionError):
+                pass
+        row['choose']=dated
+        rows.append(row)
+    return dict(model=MODEL,revision=REVISION,rows=rows)
+
+
+def evaluate(data, questions, docs):
+    stats = {k:[0,0,0,0] for k in ('none','text','year','choose','rule')}
+    for row,query in zip(data['rows'], questions,strict=True):
+        q=row['query']
+        assert q==query['query']
+        expected = query['year']+'-'+query['field']
+        for k in stats:
+            method = 'year' if k in ('rule','choose') else k
+            matches=[] if method=='none' else retrieve(q,method,docs)
+            d=matches[0] if matches else None
+            supported=bool(d) and d['id']==expected
+            if k=='rule':
+                try:
+                    day=interval(d['text'])[int('截止' in q)].isoformat() if d else None
+                except ValueError:
+                    day=None
+            elif k=='choose':
+                day = None if not row[k] else valid_day(row[k]['chosen'])
+                if row[k]:
+                    assert d is not None
+                    assert row[k]['choices']==[s.isoformat()for s in interval(d['text'])]
+                    assert row[k]['chosen']==row[k]['choices'][int(row[k]['scores'][1] > row[k]['scores'][0])]
+            else:
+                assert row[k]['question']==prompt(q,d)
+                assert row[k]['selected']==(d['id'] if d else None)
+                day=valid_day(row[k]['answer'])
+            good=day==query['date']
+            for i,b in enumerate((supported,day is not None,good,good and supported)):
+                stats[k][i]+=int(b)
+    return stats
+
+
+if __name__=='__main__':
+    cli=argparse.ArgumentParser()
+    cli.add_argument('--local',type=Path)
+    cli.add_argument('--generate',action='store_true')
+    args=cli.parse_args()
+    if args.generate:
+        print(json.dumps(generate(args.local),ensure_ascii=False,indent=2))
+    else:
+        docs,labels=load_data()
+        result=json.loads((ROOT/'results/transfer.json').read_text(encoding='utf-8'))
+        print('正确片段数、有效日期数、日期正确数、日期与材料均对数')
+        print(evaluate(result,labels,docs))

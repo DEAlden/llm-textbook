@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 317" width="960" height="317"><title>平均值相同的两个二值数组</title>
+<rect width="960" height="317" fill="#FAF9F4" rx="12"/>
+<rect x="62" y="70" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="62" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="62" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="62" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="118" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="110" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="158" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="158" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="158" y="166" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="158" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="206" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="206" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="206" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="206" y="214" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<path d="M157 67 L157 262" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M62 165 L253 165" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="157" y="41.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">图像甲</text>
+<rect x="700" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="700" y="118" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="700" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="700" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="748" y="70" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="748" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="748" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="748" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="796" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="796" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="796" y="166" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="796" y="214" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="844" y="70" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="844" y="118" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<rect x="844" y="166" width="46" height="46" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="844" y="214" width="46" height="46" rx="2" fill="#D8E6E4" stroke="none" stroke-width="1.5"/>
+<path d="M795 67 L795 262" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M700 165 L891 165" fill="none" stroke="#123345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="795" y="41.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">图像乙</text>
+<text x="480" y="62.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">局部均值</text>
+<rect x="392" y="97" width="86" height="69" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="435" y="140.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#123345" data-w="78">0.5</text>
+<rect x="482" y="97" width="86" height="69" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="525" y="140.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#123345" data-w="78">0</text>
+<rect x="392" y="170" width="86" height="69" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="435" y="213.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#123345" data-w="78">0</text>
+<rect x="482" y="170" width="86" height="69" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="525" y="213.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#123345" data-w="78">0.5</text>
+<path d="M270 167 L370 167" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M365.356 172.541 L376 167 L365.356 161.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M681 167 L595 167" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M599.644 161.459 L589 167 L599.644 172.541 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="480" y="292.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">每四格取一次平均，组内的位置差异消失</text>
+</svg>

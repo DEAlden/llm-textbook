@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 316" width="960" height="316"><title>编码器与解码器的两种连接方式</title>
+<rect width="960" height="316" fill="#FAF9F4" rx="12"/>
+<text x="96" y="82.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">最终状态</text>
+<rect x="200" y="45" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="234.5" y="82.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₁</text>
+<path d="M271 74 L284 74" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M280.904 77.694 L288 74 L280.904 70.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="291" y="45" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="325.5" y="82.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₂</text>
+<path d="M362 74 L375 74" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M371.904 77.694 L379 74 L371.904 70.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="382" y="45" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="416.5" y="82.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₃</text>
+<path d="M453 74 L466 74" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M462.904 77.694 L470 74 L462.904 70.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="473" y="45" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="507.5" y="82.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₄</text>
+<path d="M552 75 L743 75" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M738.356 80.541 L749 75 L738.356 69.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="759" y="45" width="171" height="59" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="844.5" y="83.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="163">解码器</text>
+<text x="843" y="139.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">初始化状态</text>
+<text x="96" y="232.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">注意力</text>
+<rect x="200" y="195" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="234.5" y="232.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₁</text>
+<path d="M271 224 L284 224" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M280.904 227.694 L288 224 L280.904 220.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M234 254 Q238 303 623 253" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="291" y="195" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="325.5" y="232.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₂</text>
+<path d="M362 224 L375 224" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M371.904 227.694 L379 224 L371.904 220.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M325 254 Q329 303 623 253" fill="none" stroke="#B34812" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="382" y="195" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="416.5" y="232.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₃</text>
+<path d="M453 224 L466 224" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M462.904 227.694 L470 224 L462.904 220.306 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M416 254 Q420 303 623 253" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="473" y="195" width="69" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="507.5" y="232.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="61">h₄</text>
+<path d="M507 254 Q511 303 623 253" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="590" y="192" width="95" height="65" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="637.5" y="232.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="87">加权和</text>
+<path d="M692 225 L743 225" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M738.356 230.541 L749 225 L738.356 219.459 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="759" y="195" width="171" height="59" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="844.5" y="233.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="163">解码器</text>
+<text x="843" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">逐步更新</text>
+<path d="M34 157 L918 157" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

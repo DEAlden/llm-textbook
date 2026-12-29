@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 273" width="960" height="273"><title>可行条件和最小性条件的交集</title>
+<rect width="960" height="273" fill="#FAF9F4" rx="12"/>
+<text x="388" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">6</text>
+<rect x="341" y="68" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="388.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<rect x="341" y="131" width="95" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="388.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="87">是</text>
+<rect x="341" y="194" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="388.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<text x="497" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">7</text>
+<rect x="450" y="68" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<rect x="450" y="131" width="95" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="87">是</text>
+<rect x="450" y="194" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<text x="606" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">8</text>
+<rect x="559" y="68" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="606.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<rect x="559" y="131" width="95" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="606.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="87">是</text>
+<rect x="559" y="194" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="606.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<text x="715" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">9</text>
+<rect x="668" y="68" width="95" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="715.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="87">是</text>
+<rect x="668" y="131" width="95" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="715.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="87">是</text>
+<rect x="668" y="194" width="95" height="51" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="715.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="87">是</text>
+<text x="824" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">10</text>
+<rect x="777" y="68" width="95" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="87">是</text>
+<rect x="777" y="131" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<rect x="777" y="194" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="824.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<text x="933" y="45.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">11</text>
+<rect x="886" y="68" width="95" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="933.5" y="101.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="87">是</text>
+<rect x="886" y="131" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="933.5" y="164.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<rect x="886" y="194" width="95" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="933.5" y="227.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="87">否</text>
+<text x="38" y="41.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">候选批数 y</text>
+<text x="38" y="103.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">64y 至少为 513</text>
+<text x="38" y="165.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">64(y − 1) 小于 513</text>
+<text x="38" y="227.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">同时满足</text>
+</svg>

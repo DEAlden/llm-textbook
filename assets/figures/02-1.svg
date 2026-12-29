@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 268" width="960" height="268"><title>国家权力的编码</title>
+<rect width="960" height="268" fill="#FAF9F4" rx="12"/>
+<text x="84" y="60.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">12 个字节</text>
+<text x="84" y="143.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">4 个字符</text>
+<text x="84" y="226.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">2 个词元</text>
+<rect x="177" y="22" width="182" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="268" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="174">E5 9B BD</text>
+<rect x="177" y="104" width="182" height="58" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="268" y="142.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="174">国</text>
+<rect x="367" y="22" width="182" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="458" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="174">E5 AE B6</text>
+<rect x="367" y="104" width="182" height="58" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="458" y="142.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="174">家</text>
+<rect x="557" y="22" width="182" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="648" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="174">E6 9D 83</text>
+<rect x="557" y="104" width="182" height="58" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="648" y="142.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="174">权</text>
+<rect x="747" y="22" width="182" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="838" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="174">E5 8A 9B</text>
+<rect x="747" y="104" width="182" height="58" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="838" y="142.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="174">力</text>
+<rect x="177" y="186" width="372" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="363" y="224.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71" data-w="364">国家    99599</text>
+<rect x="557" y="186" width="372" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="743" y="224.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71" data-w="364">权力    105430</text>
+</svg>

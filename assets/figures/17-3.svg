@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>查询与键值头的共享关系</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="161" y="43.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">多头注意力</text>
+<path d="M40 95 L41.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="40" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M75 95 L76.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="75" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M110 95 L111.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="110" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M145 95 L146.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="145" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M180 95 L181.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="180" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M215 95 L216.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="215" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M250 95 L251.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="250" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M285 95 L286.5 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="285" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<rect x="29.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="64.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="99.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="134.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="169.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="204.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="239.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="274.5" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="163" y="236.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">8 个查询头，8 个键值头</text>
+<text x="476" y="43.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">分组查询</text>
+<path d="M355 95 L409 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="355" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M390 95 L409 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="390" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M425 95 L409 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="425" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M460 95 L409 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="460" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M495 95 L549 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="495" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M530 95 L549 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="530" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M565 95 L549 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="565" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M600 95 L549 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="600" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<rect x="397" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="537" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="478" y="236.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">8 个查询头，2 个键值头</text>
+<path d="M322 27 L322 244" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="791" y="43.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">多查询</text>
+<path d="M670 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="670" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M705 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="705" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M740 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="740" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M775 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="775" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M810 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="810" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M845 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="845" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M880 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="880" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<path d="M915 95 L794 177" fill="none" stroke="#188384" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="915" cy="92" r="11" fill="#006F71" stroke="none" stroke-width="2"/>
+<rect x="782" y="167" width="24" height="24" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="793" y="236.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">8 个查询头，1 个键值头</text>
+<path d="M637 27 L637 244" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

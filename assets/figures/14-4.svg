@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 289" width="960" height="289"><title>文档和授权来自不同途径</title>
+<rect width="960" height="289" fill="#FAF9F4" rx="12"/>
+<rect x="26" y="33" width="168" height="62" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="110" y="72.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="160">外部文档</text>
+<path d="M201 64 L246 64" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M241.356 69.541 L252 64 L241.356 58.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="260" y="33" width="212" height="62" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="366" y="72.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="204">检索与建模</text>
+<path d="M482 64 L596.651 122.281" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M590.001 125.116 L602 125 L595.023 115.237 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="552" y="60.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">请求</text>
+<rect x="26" y="186" width="168" height="62" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="110" y="225.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="160">用户与应用</text>
+<path d="M201 217 L246 217" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M241.356 222.541 L252 217 L241.356 211.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="260" y="186" width="212" height="62" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="366" y="225.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="204">允许的操作范围</text>
+<path d="M482 217 L596.633 159.683" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M594.958 166.716 L602 157 L590.002 156.804 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="552" y="213.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">授权</text>
+<rect x="616" y="97" width="128" height="88" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="680" y="134.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="120">独立</text>
+<text x="680" y="163.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="120">校验</text>
+<path d="M752 141 L811 141" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M806.356 146.541 L817 141 L806.356 135.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="825" y="110" width="110" height="62" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="880" y="149.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="102">执行</text>
+<text x="682" y="237.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">缺少授权时停止</text>
+</svg>

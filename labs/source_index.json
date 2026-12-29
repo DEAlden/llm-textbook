@@ -1,0 +1,170 @@
+{
+  "2020-pre": {
+    "year": 2020,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/201908/20190819/1814520332.html",
+    "article": 19,
+    "sha256": "e5cce831356fd99c708ac27e759a87adc666f9d5428cd9d149918bb2471877c6"
+  },
+  "2020-registration": {
+    "year": 2020,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/201908/20190819/1814520332.html",
+    "article": 19,
+    "sha256": "fc99faed9a602b0b4aaa6eb14c8ddf307c64ccebd9366b6f8b3809bdc0a8bcaa"
+  },
+  "2020-exam": {
+    "year": 2020,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/201908/20190819/1814520332.html",
+    "article": 31,
+    "sha256": "a08a58638195252f0cb77ed6d3f10259297d1c359fea5a539bea04562a01d6b0"
+  },
+  "2021-pre": {
+    "year": 2021,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202009/20200904/1972918872.html",
+    "article": 19,
+    "sha256": "25528e931c584e45633a3f019c44373f9035f1cc61be4122dfbfa637fb154301"
+  },
+  "2021-registration": {
+    "year": 2021,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202009/20200904/1972918872.html",
+    "article": 19,
+    "sha256": "a880cae0df6e6acb9f64c2a6c5c942c5f566095deb6516f0da73bd305432b66a"
+  },
+  "2021-exam": {
+    "year": 2021,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202009/20200904/1972918872.html",
+    "article": 31,
+    "sha256": "b35025cf761b7a64d6641f3a07bd5d8a684de545cc23e5a134a61ae1db69382d"
+  },
+  "2022-pre": {
+    "year": 2022,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202109/20210903/2105941509.html",
+    "article": 19,
+    "sha256": "397a2fc717cb1d22f85411ef211ec862c5c23ada966c70fdd73814cdbfaa6207"
+  },
+  "2022-registration": {
+    "year": 2022,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202109/20210903/2105941509.html",
+    "article": 19,
+    "sha256": "06eb6a7a7260f35f2edd09840595549a467c80ab6e3b9ed7a65762163d158098"
+  },
+  "2022-exam": {
+    "year": 2022,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202109/20210903/2105941509.html",
+    "article": 31,
+    "sha256": "2b894c42a2b7f5fba416e0096edfd1b4c2ae702fe501c8e68b8a334f2d9a415f"
+  },
+  "2023-pre": {
+    "year": 2023,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202209/20220906/2215398338.html",
+    "article": 19,
+    "sha256": "4febcc7230f6a5d2364ba4c5a819f184804bb78b6c718f72a1cb226a224e0d26"
+  },
+  "2023-registration": {
+    "year": 2023,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202209/20220906/2215398338.html",
+    "article": 19,
+    "sha256": "ca3b967f0f663d29b9b281f54c092d92880c7de24864c60b18b776e936264fd4"
+  },
+  "2023-exam": {
+    "year": 2023,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202209/20220906/2215398338.html",
+    "article": 31,
+    "sha256": "ebde00d6f5db5be83f160a192ad21cc29e71886be69ffb285c79bceb25c8dc06"
+  },
+  "2027-pre": {
+    "year": 2027,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971511.html",
+    "article": 19,
+    "sha256": "57d8b438ac5e07aaa4ad76ea9b243fb22d7b9f1d36be39e533553fe922167bfb"
+  },
+  "2027-registration": {
+    "year": 2027,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971511.html",
+    "article": 19,
+    "sha256": "4e73de6a73477af07e683e5f15a395f4f48feb2ab8e307fe7af76fea5a40e5cc"
+  },
+  "2027-exam": {
+    "year": 2027,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971511.html",
+    "article": 36,
+    "sha256": "8a4713ba1a0936605680e3b1ec6b3b7941904cf1db5bd3b00a6f9c716bef8d20"
+  },
+  "2026-pre": {
+    "year": 2026,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432108.html",
+    "article": 19,
+    "sha256": "bbe08d9c449de5b706981d6e090fbab27c14bcfe56173362ebe35bdbc0c5f7d3"
+  },
+  "2026-registration": {
+    "year": 2026,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432108.html",
+    "article": 19,
+    "sha256": "93d801f2e332aeab6f63582bb116890f03cc9caf7be09c1cedf964978c7976a9"
+  },
+  "2026-exam": {
+    "year": 2026,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432108.html",
+    "article": 36,
+    "sha256": "f71eba4cd148ae66c4c37661309842eecd60f6b9e3ef85ff79ecd432b0bfd01f"
+  },
+  "2025-pre": {
+    "year": 2025,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+    "article": 19,
+    "sha256": "163f0d5def52d0dcf426b64e8893128f8d4357ef97e209901cc45dcf8fd687ad"
+  },
+  "2025-registration": {
+    "year": 2025,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+    "article": 19,
+    "sha256": "9fca7b7501d89560fd5ecedf7bad60b9a983568d64dcdf27226002d2c8cd9b54"
+  },
+  "2025-exam": {
+    "year": 2025,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+    "article": 36,
+    "sha256": "ec4fb407d4ef3d564381fe0fecebddcfa875e4c8e670deff27ae16f255ba8bc9"
+  },
+  "2024-pre": {
+    "year": 2024,
+    "field": "pre",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202309/20230915/2293123516.html",
+    "article": 22,
+    "sha256": "496588c8dd98428470bf74f665a41079ecca40f787573f4bd0f88c51fbeb8fb1"
+  },
+  "2024-registration": {
+    "year": 2024,
+    "field": "registration",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202309/20230915/2293123516.html",
+    "article": 22,
+    "sha256": "df2c3acb6e4bd6c4b3714d889ad56bc00ce43782a13ebe87d707883e09ecec6e"
+  },
+  "2024-exam": {
+    "year": 2024,
+    "field": "exam",
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202309/20230915/2293123516.html",
+    "article": 33,
+    "sha256": "dcf554c0b40c604603adf13563931835842d72098d70b98fdd1df5f250eaab36"
+  }
+}

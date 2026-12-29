@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 250" width="960" height="250"><title>二元和三元语言模型的后继分布</title>
+<rect width="960" height="250" fill="#FAF9F4" rx="12"/>
+<text x="78" y="89.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">二元</text>
+<rect x="152" y="56" width="102" height="49" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="203" y="89.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="94">权</text>
+<rect x="310" y="59" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="310" y="59" width="46.667" height="14" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="390" y="100.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">28 / 96</text>
+<rect x="527" y="59" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="527" y="59" width="18.333" height="14" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="607" y="100.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">11 / 96</text>
+<rect x="744" y="59" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="744" y="59" width="95" height="14" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<text x="824" y="100.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">57 / 96</text>
+<text x="78" y="152.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">三元</text>
+<rect x="152" y="119" width="102" height="49" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="203" y="152.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="94">的权</text>
+<rect x="310" y="122" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="310" y="122" width="123.077" height="14" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="390" y="163.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">20 / 26</text>
+<rect x="527" y="122" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<text x="607" y="163.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">0 / 26</text>
+<rect x="744" y="122" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="744" y="122" width="36.923" height="14" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<text x="824" y="163.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">6 / 26</text>
+<text x="78" y="215.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">三元</text>
+<rect x="152" y="182" width="102" height="49" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="203" y="215.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="94">家权</text>
+<rect x="310" y="185" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<text x="390" y="226.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">0 / 10</text>
+<rect x="527" y="185" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<rect x="527" y="185" width="160" height="14" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="607" y="226.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">10 / 10</text>
+<rect x="744" y="185" width="160" height="14" rx="3" fill="#DDE4E3" stroke="none" stroke-width="1.5"/>
+<text x="824" y="226.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">0 / 10</text>
+<text x="78" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">模型</text>
+<text x="202" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">上文</text>
+<text x="390" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">利</text>
+<text x="607" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">力</text>
+<text x="824" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">其余字符</text>
+</svg>

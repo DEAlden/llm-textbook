@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 302" width="960" height="302"><title>条件计算中的专家路由</title>
+<rect width="960" height="302" fill="#FAF9F4" rx="12"/>
+<rect x="198" y="22" width="144" height="46" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="270" y="52.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71" data-w="136">词元甲</text>
+<path d="M270 76 L270 94" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M264.459 89.356 L270 100 L275.541 89.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="600" y="22" width="144" height="46" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="672" y="52.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="136">词元乙</text>
+<path d="M672 76 L672 94" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M666.459 89.356 L672 100 L677.541 89.356 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="140" y="106" width="665" height="47" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="472.5" y="137.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="657">路由器为每个词元选择两个分支</text>
+<rect x="38" y="231" width="157" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="116.5" y="265.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="149">专家 1</text>
+<path d="M270 159 L107.629 218.923" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M110.067 212.116 L102 221 L113.904 222.513 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="219" y="231" width="157" height="52" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="297.5" y="265.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="149">专家 2</text>
+<rect x="400" y="231" width="157" height="52" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="478.5" y="265.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="149">专家 3</text>
+<path d="M270 159 L458.285 219.173" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M452.174 223.038 L464 221 L455.548 212.481 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M672 159 L496.676 219.056" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M499.274 212.308 L491 221 L502.865 222.793 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="581" y="231" width="157" height="52" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="659.5" y="265.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="149">专家 4</text>
+<path d="M672 159 L672 215" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M666.459 210.356 L672 221 L677.541 210.356 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="762" y="231" width="157" height="52" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="840.5" y="265.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="149">专家 5</text>
+</svg>

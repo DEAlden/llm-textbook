@@ -1,0 +1,36 @@
+[
+  {
+    "year": 2024,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202309/20230915/2293123516.html",
+    "enroll_article": 22, "exam_article": 33,
+    "registration": "网上报名时间为2023年10月8日至10月25日",
+    "pre": "网上预报名时间为2023年9月24日至9月27日",
+    "exam": "初试时间为2023年12月23日至24日",
+    "note": "考试时间超过3小时或有使用画板等特殊要求的考试科目在12月25日进行"
+  },
+  {
+    "year": 2025,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+    "enroll_article": 19, "exam_article": 36,
+    "registration": "网上报名时间为2024年10月15日至10月28日",
+    "pre": "网上预报名时间为2024年10月9日至10月12日",
+    "exam": "初试时间为2024年12月21日至22日",
+    "note": "考试时长为6小时的考试科目在12月23日举行"
+  },
+  {
+    "year": 2026,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432108.html",
+    "enroll_article": 19, "exam_article": 36,
+    "registration": "网上报名时间为2025年10月16日至10月27日",
+    "pre": "网上预报名时间为2025年10月10日至10月13日",
+    "exam": "初试时间为2025年12月20日至21日"
+  },
+  {
+    "year": 2027,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971511.html",
+    "enroll_article": 19, "exam_article": 36,
+    "registration": "报名时间为2026年10月15日至10月24日",
+    "pre": "预报名时间为2026年10月9日至10月12日",
+    "exam": "初试时间为2026年12月19日至20日"
+  }
+]

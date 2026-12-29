@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 275" width="960" height="275"><title>选中为目标和替换为掩码符的差别</title>
+<rect width="960" height="275" fill="#FAF9F4" rx="12"/>
+<text x="32" y="41.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#123345">1 000 个候选位置</text>
+<rect x="31" y="65" width="754" height="52" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="408" y="99.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="746">未选中  850</text>
+<rect x="791" y="65" width="137" height="52" rx="8" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="859.5" y="99.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="129">选中 150</text>
+<path d="M793 124 L33 171" fill="none" stroke="#006F71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M926 124 L926 171" fill="none" stroke="#006F71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="31" y="180" width="707" height="54" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="384.5" y="215.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="699">掩码符  120</text>
+<rect x="743" y="180" width="89" height="54" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="787.5" y="215.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="81">15</text>
+<rect x="838" y="180" width="90" height="54" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="883" y="215.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="82">15</text>
+<text x="785" y="260.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#B34812">随机</text>
+<text x="884" y="260.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#365DA3">原样</text>
+</svg>

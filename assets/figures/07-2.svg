@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 252" width="960" height="252"><title>因果模型分类读出位置</title>
+<rect width="960" height="252" fill="#FAF9F4" rx="12"/>
+<text x="92" y="70.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">在“行”处</text>
+<rect x="184" y="35" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="238.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">该</text>
+<rect x="306" y="35" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="360.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">行</text>
+<rect x="428" y="35" width="109" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="482.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="101">缩进</text>
+<rect x="550" y="35" width="109" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="604.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="101">两个</text>
+<rect x="672" y="35" width="109" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="726.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="101">字符</text>
+<rect x="794" y="35" width="109" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="848.5" y="71.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="101">句末符</text>
+<path d="M360 125 L360 103" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M365.541 107.644 L360 97 L354.459 107.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="340" y="120.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#B34812">读取</text>
+<text x="92" y="176.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">在句末</text>
+<rect x="184" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="238.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">该</text>
+<rect x="306" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="360.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">行</text>
+<rect x="428" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="482.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">缩进</text>
+<rect x="550" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="604.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">两个</text>
+<rect x="672" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="726.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">字符</text>
+<rect x="794" y="141" width="109" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="848.5" y="177.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">句末符</text>
+<path d="M848 231 L848 209" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M853.541 213.644 L848 203 L842.459 213.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="828" y="226.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#B34812">读取</text>
+</svg>

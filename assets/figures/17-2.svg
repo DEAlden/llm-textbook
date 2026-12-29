@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 302" width="960" height="302"><title>旧键值与新查询</title>
+<rect width="960" height="302" fill="#FAF9F4" rx="12"/>
+<text x="232" y="40.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">重算整个前缀</text>
+<rect x="141" y="62" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="185" y="62" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="229" y="62" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="273" y="62" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="317" y="62" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="141" y="105" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="185" y="105" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="229" y="105" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="273" y="105" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="317" y="105" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="141" y="148" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="185" y="148" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="229" y="148" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="273" y="148" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="317" y="148" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="141" y="191" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="185" y="191" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="229" y="191" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="273" y="191" width="39" height="38" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1"/>
+<rect x="317" y="191" width="39" height="38" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1"/>
+<rect x="141" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="185" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="229" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="273" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="317" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<text x="129" y="260.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#B34812">新查询</text>
+<text x="383" y="126" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#006F71">旧查询</text>
+<text x="692" y="40.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">已缓存前四项的键和值</text>
+<rect x="601" y="62" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="645" y="62" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="689" y="62" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="733" y="62" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="777" y="62" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="601" y="105" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="645" y="105" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="689" y="105" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="733" y="105" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="777" y="105" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="601" y="148" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="645" y="148" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="689" y="148" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="733" y="148" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="777" y="148" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="601" y="191" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="645" y="191" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="689" y="191" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="733" y="191" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="777" y="191" width="39" height="38" rx="3" fill="#FFFFFF" stroke="#B5C7C9" stroke-width="1"/>
+<rect x="601" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="645" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="689" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="733" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<rect x="777" y="234" width="39" height="38" rx="3" fill="#B34812" stroke="none" stroke-width="1"/>
+<text x="589" y="260.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#B34812">新查询</text>
+<text x="705" y="151.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#006F71">跳过旧查询</text>
+<path d="M474 41 L474 274" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

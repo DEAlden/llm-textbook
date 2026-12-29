@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>投影与查询汇集</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="104" y="91.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">逐位置投影</text>
+<rect x="213" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="275" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="306" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="337" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="368" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="399" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="430" y="58" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<path d="M475 85 L586 85" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M581.356 90.541 L592 85 L581.356 79.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="610" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="647" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="684" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="721" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="758" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="795" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="832" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="869" y="51" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<text x="104" y="218.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">查询汇集</text>
+<rect x="213" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="275" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="306" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="337" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="368" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="399" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="430" y="185" width="25" height="54" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<path d="M475 212 L586 212" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M581.356 217.541 L592 212 L581.356 206.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="610" y="178" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="647" y="178" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<rect x="684" y="178" width="30" height="68" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<text x="834" y="219.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#365DA3">3 个位置</text>
+<text x="336" y="33.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71">8 个视觉位置</text>
+<text x="749" y="30.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#365DA3">8 个位置</text>
+<text x="534" y="180.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">3 个查询</text>
+</svg>

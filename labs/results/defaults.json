@@ -1,0 +1,258 @@
+{
+  "penalty": 1.0,
+  "sampled": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 7,
+    "rows": [
+      {
+        "n": 101,
+        "cap": 20,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 101 份文档，每一批最多处理 20 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "10",
+          "5",
+          "101 / 20 = 5...1",
+          "10",
+          "10"
+        ],
+        "ended": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "lengths": [
+          3,
+          2,
+          12,
+          3,
+          3
+        ],
+        "input_length": 54
+      },
+      {
+        "n": 120,
+        "cap": 20,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 120 份文档，每一批最多处理 20 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "1",
+          "120 / 20 = 6",
+          "12",
+          "2",
+          "2"
+        ],
+        "ended": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          2,
+          11,
+          3,
+          2,
+          2
+        ],
+        "input_length": 54
+      },
+      {
+        "n": 1025,
+        "cap": 128,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 1025 份文档，每一批最多处理 128 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "要处理完全部文档，首先需要计算文档总数除",
+          "1",
+          "10",
+          "5",
+          "5"
+        ],
+        "ended": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          12,
+          2,
+          3,
+          2,
+          2
+        ],
+        "input_length": 56
+      },
+      {
+        "n": 513,
+        "cap": 64,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 513 份文档，每一批最多处理 64 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "9",
+          "513 / 64 = 7...7",
+          "2",
+          "513 ÷ 64 = 7...",
+          "2"
+        ],
+        "ended": [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "lengths": [
+          2,
+          12,
+          2,
+          12,
+          2
+        ],
+        "input_length": 54
+      },
+      {
+        "n": 199,
+        "cap": 50,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 199 份文档，每一批最多处理 50 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "要处理完 199 份文档，每",
+          "5",
+          "2",
+          "5",
+          "16"
+        ],
+        "ended": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          12,
+          2,
+          2,
+          2,
+          3
+        ],
+        "input_length": 54
+      },
+      {
+        "n": 72,
+        "cap": 12,
+        "prompt": "<|im_start|>system\n按要求作答。<|im_end|>\n<|im_start|>user\n有 72 份文档，每一批最多处理 12 份。要处理完全部文档，最少需要多少批？只输出一个整数。<|im_end|>\n<|im_start|>assistant\n",
+        "texts": [
+          "8",
+          "72 ÷ 12 = 6",
+          "2",
+          "2",
+          "2"
+        ],
+        "ended": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          2,
+          11,
+          2,
+          2,
+          2
+        ],
+        "input_length": 53
+      }
+    ]
+  },
+  "year_filtered": [
+    {
+      "query": "2024年全国硕士研究生招生考试正式报名截止日期是哪天？",
+      "answer": "2024年全国硕士研究生招生考试正式报名截止日期是2023年10月2",
+      "length": 24,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2024年全国硕士研究生招生考试预报名从哪天开始？",
+      "answer": "2023年9月24日至9月27日",
+      "length": 16,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2024年全国硕士研究生招生考试初试第一天是哪天？",
+      "answer": "2024年全国硕士研究生招生考试初试第一天是2023年12月23",
+      "length": 24,
+      "changed": true,
+      "correct": false
+    },
+    {
+      "query": "2025年全国硕士研究生招生考试正式报名截止日期是哪天？",
+      "answer": "2025年全国硕士研究生招生考试正式报名截止日期是2024年10月2",
+      "length": 24,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2025年全国硕士研究生招生考试预报名从哪天开始？",
+      "answer": "2024年10月9日至10月12日",
+      "length": 17,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2025年全国硕士研究生招生考试初试第一天是哪天？",
+      "answer": "2025年全国硕士研究生招生考试初试第一天是2024年12月21",
+      "length": 24,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2026年全国硕士研究生招生考试正式报名截止日期是哪天？",
+      "answer": "2026年全国硕士研究生招生考试正式报名截止日期是2025年10月2",
+      "length": 24,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2026年全国硕士研究生招生考试预报名从哪天开始？",
+      "answer": "2025年10月10日至10月13日",
+      "length": 18,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2026年全国硕士研究生招生考试初试第一天是哪天？",
+      "answer": "2026年12月20日至21日",
+      "length": 15,
+      "changed": true,
+      "correct": false
+    },
+    {
+      "query": "2027年全国硕士研究生招生考试正式报名截止日期是哪天？",
+      "answer": "2026年10月24日",
+      "length": 12,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2027年全国硕士研究生招生考试预报名从哪天开始？",
+      "answer": "2026年10月9日至10月12日",
+      "length": 17,
+      "changed": false,
+      "correct": false
+    },
+    {
+      "query": "2027年全国硕士研究生招生考试初试第一天是哪天？",
+      "answer": "2027年12月19日",
+      "length": 12,
+      "changed": true,
+      "correct": false
+    }
+  ]
+}

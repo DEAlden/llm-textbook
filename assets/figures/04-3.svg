@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 282" width="960" height="282"><title>循环状态与位置之间的依赖</title>
+<rect width="960" height="282" fill="#FAF9F4" rx="12"/>
+<rect x="19" y="105" width="100" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="69" y="142.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="92">h₀ = 0</text>
+<path d="M126 134 L194 134" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M189.356 139.541 L200 134 L189.356 128.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="163" y="115.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">R</text>
+<rect x="209" y="105" width="109" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="263.5" y="142.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">h₁</text>
+<rect x="209" y="212" width="109" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="263.5" y="245.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="101">x₁</text>
+<path d="M263 207 L263 174" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M268.541 178.644 L263 168 L257.459 178.644 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="289" y="196.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#365DA3">U</text>
+<path d="M263 98 L263 60" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M268.541 64.644 L263 54 L257.459 64.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="263" y="35.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">预测第 2 项</text>
+<path d="M330 134 L398 134" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M393.356 139.541 L404 134 L393.356 128.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="367" y="115.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">R</text>
+<rect x="413" y="105" width="109" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="467.5" y="142.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">h₂</text>
+<rect x="413" y="212" width="109" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="467.5" y="245.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="101">x₂</text>
+<path d="M467 207 L467 174" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M472.541 178.644 L467 168 L461.459 178.644 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="493" y="196.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#365DA3">U</text>
+<path d="M467 98 L467 60" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M472.541 64.644 L467 54 L461.459 64.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="467" y="35.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">预测第 3 项</text>
+<path d="M534 134 L602 134" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M597.356 139.541 L608 134 L597.356 128.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="571" y="115.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">R</text>
+<rect x="617" y="105" width="109" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="671.5" y="142.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">h₃</text>
+<rect x="617" y="212" width="109" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="671.5" y="245.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="101">x₃</text>
+<path d="M671 207 L671 174" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M676.541 178.644 L671 168 L665.459 178.644 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="697" y="196.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#365DA3">U</text>
+<path d="M671 98 L671 60" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M676.541 64.644 L671 54 L665.459 64.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="671" y="35.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">预测第 4 项</text>
+<path d="M738 134 L806 134" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M801.356 139.541 L812 134 L801.356 128.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="775" y="115.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">R</text>
+<rect x="821" y="105" width="109" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="875.5" y="142.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="101">h₄</text>
+<rect x="821" y="212" width="109" height="50" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="875.5" y="245.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="101">x₄</text>
+<path d="M875 207 L875 174" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M880.541 178.644 L875 168 L869.459 178.644 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="901" y="196.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#365DA3">U</text>
+<path d="M875 98 L875 60" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M880.541 64.644 L875 54 L869.459 64.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="875" y="35.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">预测第 5 项</text>
+</svg>

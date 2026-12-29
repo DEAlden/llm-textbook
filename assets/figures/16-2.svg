@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 300" width="960" height="300"><title>错误筛查的混淆矩阵</title>
+<rect width="960" height="300" fill="#FAF9F4" rx="12"/>
+<text x="397" y="48.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">送人工复核</text>
+<text x="700" y="48.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">自动放行</text>
+<text x="131" y="129.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345">实际有错</text>
+<rect x="253" y="74" width="290" height="94" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="398" y="114.04" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="282">8</text>
+<text x="398" y="144.76" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="282">找到的错误</text>
+<rect x="559" y="74" width="290" height="94" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="704" y="114.04" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="282">2</text>
+<text x="704" y="144.76" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="282">漏报</text>
+<text x="131" y="235.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345">实际正确</text>
+<rect x="253" y="179" width="290" height="94" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="398" y="219.04" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="282">12</text>
+<text x="398" y="249.76" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="282">误报</text>
+<rect x="559" y="179" width="290" height="94" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="704" y="219.04" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="282">78</text>
+<text x="704" y="249.76" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="282">正确放行</text>
+</svg>

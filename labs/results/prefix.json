@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 7,
+    "groups": {
+      "with_unk": {
+        "count": 423,
+        "average": 0.5540256773960506,
+        "contribution": 0.08866926278415793
+      },
+      "without_unk": {
+        "count": 2220,
+        "average": 0.12096290661542265,
+        "contribution": 0.10160334948400995
+      }
+    },
+    "total": 0.19027261226816788
+  },
+  {
+    "seed": 17,
+    "groups": {
+      "with_unk": {
+        "count": 423,
+        "average": 0.5148910094541332,
+        "contribution": 0.08240593908403268
+      },
+      "without_unk": {
+        "count": 2220,
+        "average": 0.10569142585836334,
+        "contribution": 0.08877599901837556
+      }
+    },
+    "total": 0.17118193810240823
+  },
+  {
+    "seed": 27,
+    "groups": {
+      "with_unk": {
+        "count": 423,
+        "average": 0.569282910462918,
+        "contribution": 0.09111111279826498
+      },
+      "without_unk": {
+        "count": 2220,
+        "average": 0.1394325422150343,
+        "contribution": 0.11711700481172006
+      }
+    },
+    "total": 0.20822811760998505
+  }
+]

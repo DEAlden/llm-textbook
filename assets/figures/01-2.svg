@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 244" width="960" height="244"><title>改变样本空间后的相对频率</title>
+<rect width="960" height="244" fill="#FAF9F4" rx="12"/>
+<text x="29" y="51.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#123345">全部后继</text>
+<text x="29" y="88.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" fill="#455E6A">共 96 处</text>
+<rect x="209" y="29" width="205.542" height="62" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="311.771" y="67.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.54166666666666">利 28</text>
+<text x="313.271" y="118.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">29.2%</text>
+<rect x="417.542" y="29" width="78.927" height="62" rx="4" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="457.005" y="67.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="70.92708333333333">力 11</text>
+<text x="458.505" y="118.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">11.5%</text>
+<rect x="499.469" y="29" width="421.531" height="62" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="710.234" y="67.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="413.53125">其余 57</text>
+<text x="711.734" y="118.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A">59.4%</text>
+<text x="29" y="158.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#123345">两个候选</text>
+<text x="29" y="195.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" fill="#455E6A">共 39 处</text>
+<rect x="209" y="136" width="510.333" height="62" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="464.167" y="174.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="502.33333333333337">利 28</text>
+<text x="465.667" y="225.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">71.8%</text>
+<rect x="722.333" y="136" width="198.667" height="62" rx="4" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="821.667" y="174.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="190.66666666666666">力 11</text>
+<text x="823.167" y="225.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">28.2%</text>
+</svg>

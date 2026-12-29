@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 344" width="960" height="344"><title>自注意力的数据流</title>
+<rect width="960" height="344" fill="#FAF9F4" rx="12"/>
+<rect x="20" y="132" width="122" height="75" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="81" y="162.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="114">输入 H</text>
+<text x="81" y="192.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="114">T × d</text>
+<path d="M152 163 L232.23 63.668" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M233.623 70.762 L236 59 L225.001 63.799 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="247" y="22" width="153" height="74" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="323.5" y="52.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="145">查询 Q</text>
+<text x="323.5" y="81.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="145">T × dₖ</text>
+<path d="M409 59 L480.409 86.822" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M474.071 90.299 L486 89 L478.094 79.973 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M152 170 L230.002 171.857" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M225.227 177.286 L236 172 L225.491 166.207 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="247" y="135" width="153" height="74" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="323.5" y="165.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="145">键 K</text>
+<text x="323.5" y="194.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="145">T × dₖ</text>
+<path d="M409 172 L480.338 146.985" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M477.789 153.751 L486 145 L474.122 143.293 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M152 177 L232.316 280.264" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M225.091 280 L236 285 L233.839 273.196 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="247" y="248" width="153" height="74" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="323.5" y="278.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="145">值 V</text>
+<text x="323.5" y="307.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="145">T × dᵥ</text>
+<rect x="496" y="58" width="228" height="113" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="610" y="92.18" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="220">缩放点积</text>
+<text x="610" y="122.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="220">逐行归一化</text>
+<text x="610" y="153.62" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="220">权重 A    T × T</text>
+<path d="M736 115 L777 115" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M772.356 120.541 L783 115 L772.356 109.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="791" y="71" width="144" height="89" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="863" y="108.54" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="136">乘 V</text>
+<text x="863" y="139.26" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="136">T × dᵥ</text>
+<path d="M413 285 H861 V237" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M861 237 L861 176" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M866.541 180.644 L861 170 L855.459 180.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="578" y="265.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">按对应行汇集</text>
+</svg>

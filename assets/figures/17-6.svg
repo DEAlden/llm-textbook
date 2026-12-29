@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 287" width="960" height="287"><title>分块管理的示意图</title>
+<rect width="960" height="287" fill="#FAF9F4" rx="12"/>
+<text x="111" y="49.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">请求甲</text>
+<rect x="228" y="21" width="208" height="44" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="332" y="50.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="200">逻辑块 1  →  2</text>
+<rect x="452" y="21" width="208" height="44" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="556" y="50.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="200">逻辑块 2  →  5</text>
+<rect x="676" y="21" width="208" height="44" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="780" y="50.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71" data-w="200">逻辑块 3  →  1</text>
+<text x="111" y="109.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">请求乙</text>
+<rect x="228" y="81" width="208" height="44" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332" y="110.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="200">逻辑块 1  →  4</text>
+<rect x="452" y="81" width="208" height="44" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="556" y="110.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812" data-w="200">逻辑块 2  →  3</text>
+<text x="114" y="178.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">物理块 1</text>
+<rect x="36" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="77" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="118" y="198" width="37" height="51" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<rect x="159" y="198" width="37" height="51" rx="3" fill="#DCF1EB" stroke="none" stroke-width="1.5"/>
+<text x="294" y="178.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">物理块 2</text>
+<rect x="216" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="257" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="298" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="339" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="474" y="178.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">物理块 3</text>
+<rect x="396" y="198" width="37" height="51" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="437" y="198" width="37" height="51" rx="3" fill="#FDE8D4" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="198" width="37" height="51" rx="3" fill="#FDE8D4" stroke="none" stroke-width="1.5"/>
+<rect x="519" y="198" width="37" height="51" rx="3" fill="#FDE8D4" stroke="none" stroke-width="1.5"/>
+<text x="654" y="178.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">物理块 4</text>
+<rect x="576" y="198" width="37" height="51" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="617" y="198" width="37" height="51" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="658" y="198" width="37" height="51" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="699" y="198" width="37" height="51" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="834" y="178.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">物理块 5</text>
+<rect x="756" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="797" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="879" y="198" width="37" height="51" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+</svg>

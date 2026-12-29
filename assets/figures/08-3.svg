@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 382" width="960" height="382"><title>小型字符模型的训练曲线</title>
+<rect width="960" height="382" fill="#FAF9F4" rx="12"/>
+<path d="M59 268 L412 268" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="46" y="275.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">1</text>
+<path d="M59 198 L412 198" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="46" y="205.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">3</text>
+<path d="M59 128 L412 128" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="46" y="135.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">5</text>
+<path d="M59 58 L412 58" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="46" y="65.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">7</text>
+<path d="M59 268 L59 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="59" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">0</text>
+<path d="M147.25 268 L147.25 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="147.25" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">3</text>
+<path d="M235.5 268 L235.5 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="235.5" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">6</text>
+<path d="M323.75 268 L323.75 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="323.75" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">9</text>
+<path d="M412 268 L412 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="412" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">12</text>
+<path d="M59 58 L59 268" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M59 268 L412 268" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="235.5" y="338.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#123345">训练轮次</text>
+<text x="59" y="38.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">平均损失（纳特）</text>
+<path d="M59 72.169 L88.417 136.13 L117.833 173.519 L147.25 196.595 L176.667 209.99 L206.083 219.895 L235.5 227.841 L264.917 234.436 L294.333 240.659 L323.75 246.78 L353.167 251.841 L382.583 256.697 L412 261.057" fill="none" stroke="#006F71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M59 72.247 L88.417 133.209 L117.833 165.204 L147.25 180.803 L176.667 187.54 L206.083 191.446 L235.5 192.543 L264.917 193.802 L294.333 193.737 L323.75 192.689 L353.167 190.536 L382.583 189.573 L412 187.156" fill="none" stroke="#B34812" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="139" y="360.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#006F71">训练集</text>
+<text x="332" y="360.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#B34812">验证集</text>
+<path d="M537 246.276 L904 246.276" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="524" y="253.976" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">3.1</text>
+<path d="M537 173.862 L904 173.862" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="524" y="181.562" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">3.2</text>
+<path d="M537 101.448 L904 101.448" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="524" y="109.148" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">3.3</text>
+<path d="M537 268 L537 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="537" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">5</text>
+<path d="M641.857 268 L641.857 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="641.857" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">7</text>
+<path d="M746.714 268 L746.714 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="746.714" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">9</text>
+<path d="M904 268 L904 274" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="904" y="300.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">12</text>
+<path d="M537 58 L537 268" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M537 268 L904 268" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="720.5" y="338.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#123345">训练轮次</text>
+<text x="537" y="38.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">各次运行的验证损失（纳特）</text>
+<path d="M537 183.909 L904 183.909" fill="none" stroke="#123345" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M537 190.096 L589.429 232.69 L641.857 242.925 L694.286 232.956 L746.714 205.755 L799.143 182.683 L851.571 162.453 L904 105.141" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="537" cy="190.096" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="589.429" cy="232.69" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="641.857" cy="242.925" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="694.286" cy="232.956" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="746.714" cy="205.755" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="799.143" cy="182.683" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="851.571" cy="162.453" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="904" cy="105.141" r="4" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="585" y="360.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71">种子 7</text>
+<path d="M537 170.276 L589.429 188.1 L641.857 219.326 L694.286 230.047 L746.714 212.513 L799.143 153.177 L851.571 141.144 L904 95.367" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="537" cy="170.276" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="589.429" cy="188.1" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="641.857" cy="219.326" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="694.286" cy="230.047" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="746.714" cy="212.513" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="799.143" cy="153.177" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="851.571" cy="141.144" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="904" cy="95.367" r="4" fill="#B34812" stroke="none" stroke-width="2"/>
+<text x="722" y="360.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812">种子 17</text>
+<path d="M537 188.884 L589.429 196.55 L641.857 233.28 L694.286 228.451 L746.714 208.182 L799.143 156.951 L851.571 129.406 L904 82.495" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="537" cy="188.884" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="589.429" cy="196.55" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="641.857" cy="233.28" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="694.286" cy="228.451" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="746.714" cy="208.182" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="799.143" cy="156.951" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="851.571" cy="129.406" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<circle cx="904" cy="82.495" r="4" fill="#365DA3" stroke="none" stroke-width="2"/>
+<text x="859" y="360.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#365DA3">种子 27</text>
+<text x="646" y="99.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#123345">二元模型 3.186</text>
+<path d="M610 111 L605.157 184" fill="none" stroke="#123345" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

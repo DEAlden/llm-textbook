@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 308" width="960" height="308"><title>分头前后的下标</title>
+<rect width="960" height="308" fill="#FAF9F4" rx="12"/>
+<text x="191" y="46.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">两个输入位置</text>
+<rect x="26" y="76" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="65" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">1</text>
+<rect x="108" y="76" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="147" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">2</text>
+<rect x="190" y="76" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="229" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">3</text>
+<rect x="272" y="76" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="311" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">4</text>
+<rect x="26" y="142" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="65" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">5</text>
+<rect x="108" y="142" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="147" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">6</text>
+<rect x="190" y="142" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="229" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">7</text>
+<rect x="272" y="142" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="311" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">8</text>
+<text x="602" y="46.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">第一头</text>
+<rect x="522" y="76" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="561" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">1</text>
+<rect x="604" y="76" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="643" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">2</text>
+<rect x="522" y="142" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="561" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">5</text>
+<rect x="604" y="142" width="78" height="62" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="643" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#006F71" data-w="70">6</text>
+<text x="842" y="46.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">第二头</text>
+<rect x="762" y="76" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="801" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">3</text>
+<rect x="844" y="76" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="883" y="116.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">4</text>
+<rect x="762" y="142" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="801" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">7</text>
+<rect x="844" y="142" width="78" height="62" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="883" y="182.45" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="500" text-anchor="middle" fill="#B34812" data-w="70">8</text>
+<text x="187" y="228.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#006F71">蓝绿色为第一个头</text>
+<text x="187" y="266.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#B34812">橙色为第二个头</text>
+<path d="M380 143 L479 143" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M474.356 148.541 L485 143 L474.356 137.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="718" y="248.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71">第一头的第二行是 5、6</text>
+</svg>

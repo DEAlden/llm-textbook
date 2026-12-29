@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 245" width="960" height="245"><title>交叉熵的梯度</title>
+<rect width="960" height="245" fill="#FAF9F4" rx="12"/>
+<text x="152" y="39.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">预测概率 p</text>
+<text x="56" y="91.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">力</text>
+<rect x="88" y="61" width="175" height="46" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175.5" y="92.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="167">0.7054</text>
+<text x="56" y="149.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">利</text>
+<rect x="88" y="119" width="175" height="46" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175.5" y="150.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="167">0.2595</text>
+<text x="56" y="207.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">限</text>
+<rect x="88" y="177" width="175" height="46" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="175.5" y="208.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="167">0.0351</text>
+<text x="304" y="149.85" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="500" text-anchor="middle" fill="#123345">−</text>
+<text x="471" y="39.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">独热标签</text>
+<text x="375" y="91.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">力</text>
+<rect x="407" y="61" width="175" height="46" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="494.5" y="92.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="167">1</text>
+<text x="375" y="149.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">利</text>
+<rect x="407" y="119" width="175" height="46" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="494.5" y="150.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="167">0</text>
+<text x="375" y="207.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">限</text>
+<rect x="407" y="177" width="175" height="46" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="494.5" y="208.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="167">0</text>
+<text x="623" y="149.85" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="500" text-anchor="middle" fill="#123345">=</text>
+<text x="790" y="39.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">分数梯度 g</text>
+<text x="694" y="91.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">力</text>
+<rect x="726" y="61" width="175" height="46" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="813.5" y="92.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="167">−0.2946</text>
+<text x="694" y="149.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">利</text>
+<rect x="726" y="119" width="175" height="46" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="813.5" y="150.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="167">0.2595</text>
+<text x="694" y="207.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">限</text>
+<rect x="726" y="177" width="175" height="46" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="813.5" y="208.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="167">0.0351</text>
+</svg>

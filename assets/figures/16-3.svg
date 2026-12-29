@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 235" width="960" height="235"><title>不一致的配对数量</title>
+<rect width="960" height="235" fill="#FAF9F4" rx="12"/>
+<path d="M418 42 L418 202" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="389" y="85.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812">0</text>
+<rect x="420" y="52" width="150" height="48" rx="2" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="495" y="84.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="142">10</text>
+<text x="44" y="83.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">甲组</text>
+<rect x="118" y="142" width="300" height="48" rx="2" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="268" y="174.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="292">20</text>
+<rect x="420" y="142" width="450" height="48" rx="2" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="645" y="174.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="442">30</text>
+<text x="44" y="173.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">乙组</text>
+<text x="266" y="29.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">新增错误</text>
+<text x="614" y="29.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">修正错误</text>
+</svg>

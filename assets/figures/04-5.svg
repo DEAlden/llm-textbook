@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 322" width="960" height="322"><title>长短期记忆的直接路径和门控过程</title>
+<rect width="960" height="322" fill="#FAF9F4" rx="12"/>
+<rect x="22" y="44" width="128" height="54" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="86" y="79.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="120">旧记忆</text>
+<path d="M160 71 L274 71" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M269.356 76.541 L280 71 L269.356 65.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="254" y="164" width="120" height="60" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="314" y="202.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="112">遗忘门</text>
+<circle cx="313" cy="71" r="27" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="313" y="80.5" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="650" text-anchor="middle" fill="#FFFFFF">×</text>
+<path d="M313 154 L313 112" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M318.541 116.644 L313 106 L307.459 116.644 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="387" y="164" width="118" height="60" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="446" y="202.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="110">输入门</text>
+<rect x="526" y="164" width="117" height="60" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="584.5" y="202.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="109">候选值</text>
+<circle cx="515" cy="123" r="21" fill="#123345" stroke="none" stroke-width="2"/>
+<text x="515" y="130.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#FFFFFF">×</text>
+<path d="M448 154 L481.89 133.145" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M480.839 140.298 L487 130 L475.031 130.859 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M584 154 L547.209 132.977" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M553.991 130.47 L542 130 L548.492 140.092 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M344 71 L473 71" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M468.356 76.541 L479 71 L468.356 65.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="515" cy="71" r="24" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="515" y="79.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#FFFFFF">+</text>
+<path d="M515 102 L515 97.5" fill="none" stroke="#123345" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M518.232 100.209 L515 94 L511.768 100.209 Z" fill="#123345" stroke="#123345" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M545 71 L772 71" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M767.356 76.541 L778 71 L767.356 65.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="791" y="44" width="142" height="54" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="862" y="79.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="134">新记忆</text>
+<rect x="660" y="164" width="115" height="60" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="717.5" y="202.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="107">输出门</text>
+<path d="M863 98 L863 139" fill="none" stroke="#006F71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M863 139 L863 157" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M857.459 152.356 L863 163 L868.541 152.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="815" y="137.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">tanh</text>
+<circle cx="863" cy="194" r="24" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="863" y="203.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#FFFFFF">×</text>
+<path d="M785 194 L826 194" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M821.356 199.541 L832 194 L821.356 188.459 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M863 225 L863 251" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M857.459 246.356 L863 257 L868.541 246.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="863" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">新隐藏状态</text>
+<rect x="252" y="262" width="523" height="44" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="513.5" y="291.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="515">上一隐藏状态与本步输入</text>
+<path d="M313 258 L313 235.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M317.156 238.983 L313 231 L308.844 238.983 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M448 258 L448 235.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M452.156 238.983 L448 231 L443.844 238.983 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M584 258 L584 235.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M588.156 238.983 L584 231 L579.844 238.983 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M718 258 L718 235.5" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M722.156 238.983 L718 231 L713.844 238.983 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="26" y="186.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" fill="#455E6A">逐坐标相乘</text>
+<text x="26" y="224.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" fill="#455E6A">逐坐标相加</text>
+<text x="178" y="188.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71">×</text>
+<text x="178" y="225.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71">+</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 338" width="960" height="338"><title>用七个短语实例学习合并次序</title>
+<rect width="960" height="338" fill="#FAF9F4" rx="12"/>
+<text x="221" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">初始切分</text>
+<text x="509" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">合并“国家”</text>
+<text x="797" y="44.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">合并“权力”</text>
+<text x="41" y="104.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">× 3</text>
+<rect x="109" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">国</text>
+<rect x="166" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">家</text>
+<rect x="223" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="249.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="280" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">力</text>
+<path d="M347 97 L375 97" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M370.356 102.541 L381 97 L370.356 91.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="397" y="74" width="110" height="46" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="452" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="102">国家</text>
+<rect x="511" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="537.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="568" y="74" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="594.5" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">力</text>
+<path d="M635 97 L663 97" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M658.356 102.541 L669 97 L658.356 91.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="685" y="74" width="110" height="46" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="740" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="102">国家</text>
+<rect x="799" y="74" width="110" height="46" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="854" y="105.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="102">权力</text>
+<text x="41" y="169.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">× 2</text>
+<rect x="109" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">国</text>
+<rect x="166" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">家</text>
+<rect x="223" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="249.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="280" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<path d="M347 162 L375 162" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M370.356 167.541 L381 162 L370.356 156.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="397" y="139" width="110" height="46" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="452" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="102">国家</text>
+<rect x="511" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="537.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="568" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="594.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<path d="M635 162 L663 162" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M658.356 167.541 L669 162 L658.356 156.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="685" y="139" width="110" height="46" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="740" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="102">国家</text>
+<rect x="799" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="825.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="856" y="139" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="882.5" y="170.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<text x="41" y="234.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">× 1</text>
+<rect x="109" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="166" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">力</text>
+<rect x="223" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="249.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="280" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<path d="M347 227 L375 227" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M370.356 232.541 L381 227 L370.356 221.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="397" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="423.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="454" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="480.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">力</text>
+<rect x="511" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="537.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="568" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="594.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<path d="M635 227 L663 227" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M658.356 232.541 L669 227 L658.356 221.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="685" y="204" width="110" height="46" rx="4" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="740" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="102">权力</text>
+<rect x="799" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="825.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">机</text>
+<rect x="856" y="204" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="882.5" y="235.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">关</text>
+<text x="41" y="299.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">× 1</text>
+<rect x="109" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">公</text>
+<rect x="166" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="192.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">民</text>
+<rect x="223" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="249.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="280" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">利</text>
+<path d="M347 292 L375 292" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M370.356 297.541 L381 292 L370.356 286.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="397" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="423.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">公</text>
+<rect x="454" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="480.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">民</text>
+<rect x="511" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="537.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="568" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="594.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">利</text>
+<path d="M635 292 L663 292" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M658.356 297.541 L669 292 L658.356 286.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="685" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="711.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">公</text>
+<rect x="742" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="768.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">民</text>
+<rect x="799" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="825.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">权</text>
+<rect x="856" y="269" width="53" height="46" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="882.5" y="300.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="45">利</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 301" width="960" height="301"><title>分解一次低秩适配的损失</title>
+<rect width="960" height="301" fill="#FAF9F4" rx="12"/>
+<text x="94" y="65.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">训练前</text>
+<rect x="193" y="32" width="522.252" height="51" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="454.126" y="65.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FFFFFF">3.678</text>
+<rect x="715.252" y="32" width="110.508" height="51" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="770.506" y="65.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FFFFFF">0.778</text>
+<text x="841.76" y="65.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#123345">总计 4.456</text>
+<text x="94" y="138.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">完整词表</text>
+<rect x="193" y="105" width="2.647" height="51" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="195.647" y="105" width="105.304" height="51" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="248.299" y="138.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FFFFFF">0.742</text>
+<text x="340" y="138.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#123345">总计 0.760</text>
+<text x="94" y="211.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345">两个候选</text>
+<rect x="193" y="178" width="449.518" height="51" rx="2" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="417.759" y="211.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FFFFFF">3.166</text>
+<rect x="642.518" y="178" width="44.331" height="51" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="702.849" y="211.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#123345">总计 3.478</text>
+<text x="283" y="272.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#006F71">进入标签集合的代价</text>
+<text x="676" y="272.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#B34812">集合内选对的代价</text>
+</svg>

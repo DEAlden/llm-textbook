@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 263" width="960" height="263"><title>OSWorld 2.1 离线集合上的两种口径</title>
+<rect width="960" height="263" fill="#FAF9F4" rx="12"/>
+<text x="110" y="73.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">Opus 5.6</text>
+<rect x="235" y="23" width="579.855" height="35" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="829.855" y="48.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#006F71">89.9%</text>
+<rect x="235" y="69" width="371.52" height="35" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="621.52" y="94.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#B34812">57.6%</text>
+<text x="110" y="175.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">Sonnet 5.6</text>
+<rect x="235" y="125" width="574.695" height="35" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="824.695" y="150.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#006F71">89.1%</text>
+<rect x="235" y="171" width="361.845" height="35" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="611.845" y="196.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#B34812">56.1%</text>
+<text x="325" y="242.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#006F71">平均部分得分</text>
+<text x="690" y="242.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#B34812">严格通过率</text>
+</svg>

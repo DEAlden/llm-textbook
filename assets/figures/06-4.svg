@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 292" width="960" height="292"><title>普通前馈层与门控前馈层</title>
+<rect width="960" height="292" fill="#FAF9F4" rx="12"/>
+<text x="240" y="42.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">普通前馈层</text>
+<text x="714" y="42.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">门控前馈层</text>
+<rect x="25" y="124" width="70" height="55" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="60" y="160.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345" data-w="62">x</text>
+<path d="M102 151 L138 151" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M133.356 156.541 L144 151 L133.356 145.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="151" y="111" width="166" height="80" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="234" y="144.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="158">投影后激活</text>
+<text x="234" y="173.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="158">宽度 f</text>
+<path d="M326 151 L360 151" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M355.356 156.541 L366 151 L355.356 145.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="372" y="124" width="73" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="408.5" y="159.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="65">输出</text>
+<path d="M472 31 L472 266" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="488" y="124" width="54" height="55" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="515" y="160.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345" data-w="46">x</text>
+<path d="M550 151 L588.049 107.515" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M589.161 114.659 L592 103 L580.821 107.361 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M550 151 L588.316 200.264" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M581.091 200 L592 205 L589.839 193.196 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="599" y="76" width="146" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="672" y="113.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="138">投影与门控</text>
+<path d="M750 105 L779.124 139.42" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M771.894 139.454 L783 144 L780.355 132.295 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="599" y="178" width="146" height="58" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="672" y="215.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="138">线性投影</text>
+<path d="M750 207 L779.293 169.718" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M780.781 176.793 L783 165 L772.067 169.946 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="810" cy="155" r="21" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="810" y="162.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#FFFFFF">×</text>
+<path d="M835 155 L853 155" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M848.356 160.541 L859 155 L848.356 149.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="865" y="128" width="78" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="904" y="163.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="70">输出</text>
+<text x="234" y="259.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">两个矩阵</text>
+<text x="722" y="270.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">三个矩阵</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>残差前向计算与反向计算</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="237" y="39.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">前向计算</text>
+<rect x="27" y="128" width="70" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="62" y="164.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="62">X</text>
+<rect x="383" y="128" width="72" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="419" y="164.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="64">Y</text>
+<rect x="150" y="128" width="131" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="215.5" y="163.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="123">F(X)</text>
+<path d="M101 156 L138 156" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M133.356 161.541 L144 156 L133.356 150.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M288 156 L304 156" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M299.356 161.541 L310 156 L299.356 150.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="335" cy="156" r="22" fill="#006F71" stroke="none" stroke-width="2"/>
+<text x="335" y="163.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="650" text-anchor="middle" fill="#FFFFFF">+</text>
+<path d="M360 156 L372 156" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M367.356 161.541 L378 156 L367.356 150.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M117 156 V85 H335 V111" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M335 111 L335 123" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M329.459 118.356 L335 129 L340.541 118.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="241" y="240.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">两路结果逐项相加</text>
+<text x="713" y="39.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">反向传播</text>
+<rect x="503" y="128" width="70" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="538" y="164.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="62">gₓ</text>
+<rect x="859" y="128" width="72" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="895" y="164.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="64">gᵧ</text>
+<rect x="626" y="128" width="131" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="691.5" y="163.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="123">Jᵀ gᵧ</text>
+<path d="M848 156 L771 156" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M775.644 150.459 L765 156 L775.644 161.541 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M622 156 L582 156" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M586.644 150.459 L576 156 L586.644 161.541 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M825 156 V85 H538 V110" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M538 110 L538 117" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M532.459 112.356 L538 123 L543.541 112.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="717" y="240.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">上游接收两路梯度之和</text>
+<path d="M472 31 L472 247" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

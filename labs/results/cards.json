@@ -1,0 +1,43 @@
+{
+  "Qwen/Qwen4-35B-A3B": {
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "layers": {
+      "linear_attention": 30,
+      "full_attention": 10
+    },
+    "maximum": 1048576,
+    "heads": 16,
+    "kv_heads": 2,
+    "experts": 256,
+    "active": 8,
+    "ngram": 10000000,
+    "count_by_type": {
+      "BF16": 56823261808,
+      "I64": 35
+    },
+    "bytes_in_index": 113646523896,
+    "files": 33,
+    "bytes_in_files": 113646722552
+  },
+  "Qwen/Qwen4-35B-A3B-FP8": {
+    "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+    "layers": {
+      "linear_attention": 30,
+      "full_attention": 10
+    },
+    "maximum": 1048576,
+    "heads": 16,
+    "kv_heads": 2,
+    "experts": 256,
+    "active": 8,
+    "ngram": 10000000,
+    "count_by_type": {
+      "BF16": 3325241968,
+      "I64": 35,
+      "F8_E4M3": 53498019840
+    },
+    "bytes_in_index": 60156564986,
+    "files": 33,
+    "bytes_in_files": 60165780266
+  }
+}

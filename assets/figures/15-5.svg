@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>视频时刻和采样位置</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="92" y="99.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#123345">每秒 1 帧</text>
+<rect x="306.48" y="67" width="74.4" height="50" rx="2" fill="#FDE8D4" stroke="none" stroke-width="1.5"/>
+<path d="M180 92 L924 92" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="180" cy="92" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="180" y="134" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">0 秒</text>
+<circle cx="552" cy="92" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="552" y="134" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">1 秒</text>
+<circle cx="924" cy="92" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="924" y="134" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">2 秒</text>
+<text x="92" y="204.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="middle" fill="#123345">每秒 5 帧</text>
+<rect x="306.48" y="172" width="74.4" height="50" rx="2" fill="#FDE8D4" stroke="none" stroke-width="1.5"/>
+<path d="M180 197 L924 197" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="180" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="180" y="239" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">0 秒</text>
+<circle cx="254.4" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="328.8" cy="197" r="8" fill="#B34812" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="403.2" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="477.6" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="552" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="552" y="239" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">1 秒</text>
+<circle cx="626.4" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="700.8" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="775.2" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="849.6" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="924" cy="197" r="8" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<text x="924" y="239" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">2 秒</text>
+<text x="346" y="41.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812">字幕出现 0.2 秒</text>
+<text x="696" y="40.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">圆点为采样时刻</text>
+</svg>

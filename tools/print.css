@@ -1,0 +1,43 @@
+@page{size:184mm 254mm;margin:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:white}
+body{font-family:var(--serif);font-size:16.6px;color:#132d3c;background:white;line-height:1.69}
+.page{break-after:page;height:254mm;width:184mm;padding:18.9mm 17.7mm 18.4mm;position:relative;background:white;overflow:hidden}
+.page:last-child{break-after:auto}
+.page:nth-child(even){padding-right:18.8mm;padding-left:16.6mm}
+.page:nth-child(odd){padding-left:18.8mm;padding-right:16.6mm}
+.page.cover{padding:0;background:#062f3f;font-size:90px}
+.cover img{height:100%;object-position:center 56%}.cover .covertext{top:8%}
+.running,.folio{position:absolute;font:12px/1.45 var(--ui);letter-spacing:.055em;color:var(--muted);display:flex;justify-content:space-between;align-items:center;left:17.7mm;right:17.7mm}
+.running{top:8mm;border-bottom:1px solid var(--rule);padding-bottom:1.9mm}.running a,.folio a{text-decoration:none;color:var(--muted)}.running a:first-child{font-weight:650;color:var(--sea)}
+.folio{bottom:6.4mm;border-top:1px solid var(--rule);padding-top:1.4mm}.folio span{color:var(--sea);font:600 14px Arial}
+.page:nth-child(even) .folio,.page:nth-child(even) .running{flex-direction:row-reverse}
+.pagebody{display:flow-root}
+.pagebody>:first-child{margin-top:0!important}.pagebody>:last-child{margin-bottom:0!important}
+h1{font-size:1.99em}h2{font-size:1.44em;margin-bottom:.62em}h3{font-size:1.06em;margin-top:1.08em}
+.chaptertitle{margin-bottom:1.08em;padding-bottom:.3em;border-bottom:1px solid var(--rule)}
+.strap{margin-bottom:.52em;font-size:.79em}
+p{margin:.65em 0;orphans:2;widows:2;word-break:normal;text-justify:inter-ideograph}
+figcaption{font-size:.78em;line-height:1.55;margin-top:.48em}
+figure{margin:.94em 0}.page figure img{width:100%;max-height:14em;object-fit:contain}
+table{margin:.9em 0;line-height:1.48}td,th{padding:.41em .55em}
+pre{line-height:1.47;font-size:.82em}blockquote{margin:.9em 0;padding:.58em .85em}
+.mathdisplay{margin:.58em 0;overflow:visible}.derivation .mathdisplay{padding:.54em .22em}
+.linkrow,.lab,.noprint{display:none}
+.toc h1{font-size:2.1em;margin-bottom:1em}.toc h2{font-size:1.04em;color:var(--sea);letter-spacing:.04em;margin:1.2em 0 .4em}
+.toc a{display:flex;gap:.85em;align-items:baseline;text-decoration:none;color:var(--ink);font:500 .96em/1.9 var(--ui)}
+.toc i{flex:1;border-bottom:1px dotted #a3b5b8}.toc b{color:var(--sea);font:600 .92em Arial}
+.toc span{font-variant-numeric:tabular-nums;color:var(--muted)}
+.toc .sections{font-size:.84em;color:var(--muted);margin-bottom:1.08em;line-height:1.65;padding-left:2.55em}
+.toc .sections a{font:inherit;display:inline;color:inherit}
+.study{font-size:.77em;margin:.65em 0 .1em}.refs p{font-size:.9em;line-height:1.5;margin:.8em 0}.refs p:has(strong){padding-left:2.9em;text-indent:-2.9em}.refs p a{overflow-wrap:normal}.refs p a.local{white-space:nowrap}.gloss table{font-size:.854em;line-height:1.48}.gloss td,.gloss th{padding:.46em .47em}.gloss td:nth-child(1){width:33%}
+.toc .mrow{margin:.82em 0}.toc .mrow p{color:var(--muted);font-size:.83em;margin:0 0 .7em 2.3em}
+.toc .sections a:hover{color:var(--sun)}.toc h2{margin-top:1.18em}.toptext{font-size:.92em;color:var(--muted)}
+.page .chaptertitle .strap{display:none}.chaptertitle p{font-size:.965em}.toc p,.toc .sections,figcaption,h2,h3{text-wrap:balance}.toc .sections a{white-space:nowrap}.toc .sections a{font-family:var(--serif)}
+.toc .mrow p{display:flex;column-gap:.96em;flex-wrap:wrap}.mrow p span{white-space:nowrap}.toc .mrow p span{color:var(--muted);line-height:1.55}
+#c04-7 .mathdisplay:has(.eqtag),#c10-6 .mathdisplay:has(.eqtag),#c11-9 .mathdisplay:has(.eqtag),#c12-2 .mathdisplay:has(.eqtag){font-size:.87em}
+.pagebody p.shortend{ text-wrap:balance; text-align:left }
+
+.pagebody figcaption,.toc p,.toc .sections{text-align:left}
+#appG-2 table td:first-child,#appG-2 table th:first-child{white-space:nowrap}
+#c20-9 table td:nth-child(-n+2),#c20-9 table th:nth-child(-n+2),#c20-1 table td:first-child,#c20-1 table th:first-child{white-space:nowrap}
+.pagebody p:has(.endmark):has(.katex ~ .endmark),.pagebody p:has(.endmark ~ .endmark){text-align:left}

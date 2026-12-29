@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 285" width="960" height="285"><title>三条解题路径</title>
+<rect width="960" height="285" fill="#FAF9F4" rx="12"/>
+<text x="89" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">直接生成</text>
+<rect x="174" y="27" width="137" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="242.5" y="63.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="129">513，64</text>
+<path d="M320 55 L777 55" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M772.356 60.541 L783 55 L772.356 49.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="790" y="27" width="135" height="56" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="857.5" y="63.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="127">答案</text>
+<text x="89" y="149.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">分步生成</text>
+<rect x="174" y="112" width="137" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="242.5" y="148.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="129">513，64</text>
+<path d="M320 140 L389 140" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M384.356 145.541 L395 140 L384.356 134.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="405" y="112" width="302" height="56" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="556" y="148.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="294">8 × 64 还少 1 份</text>
+<path d="M715 140 L777 140" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M772.356 145.541 L783 140 L772.356 134.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="790" y="112" width="135" height="56" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="857.5" y="148.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="127">答案</text>
+<text x="89" y="234.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">程序计算</text>
+<rect x="174" y="197" width="137" height="56" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="242.5" y="233.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="129">513，64</text>
+<path d="M320 225 L389 225" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M384.356 230.541 L395 225 L384.356 219.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="405" y="197" width="302" height="56" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="556" y="233.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="294">(513 + 63) 整除 64</text>
+<path d="M715 225 L777 225" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M772.356 230.541 L783 225 L772.356 219.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="790" y="197" width="135" height="56" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="857.5" y="233.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="127">答案</text>
+</svg>

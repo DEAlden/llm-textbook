@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 264" width="960" height="264"><title>相同起点与相同当前词元</title>
+<rect width="960" height="264" fill="#FAF9F4" rx="12"/>
+<text x="68" y="110.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">序列甲</text>
+<rect x="155" y="75" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="205.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">0</text>
+<path d="M261 102 L279.5 102" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M276.017 106.156 L284 102 L276.017 97.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="290" y="75" width="101" height="54" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="340.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#B34812" data-w="93">4</text>
+<path d="M396 102 L414.5 102" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M411.017 106.156 L419 102 L411.017 97.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="425" y="75" width="101" height="54" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="475.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71" data-w="93">5</text>
+<path d="M531 102 L549.5 102" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M546.017 106.156 L554 102 L546.017 97.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="560" y="75" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="610.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">6</text>
+<path d="M666 102 L684.5 102" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M681.017 106.156 L689 102 L681.017 97.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="695" y="75" width="101" height="54" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="745.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="93">7</text>
+<path d="M801 102 L819.5 102" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M816.017 106.156 L824 102 L816.017 97.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="830" y="75" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="880.5" y="111.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">1</text>
+<text x="68" y="188.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">序列乙</text>
+<rect x="155" y="153" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="205.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">0</text>
+<path d="M261 180 L279.5 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M276.017 184.156 L284 180 L276.017 175.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="290" y="153" width="101" height="54" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="340.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#B34812" data-w="93">8</text>
+<path d="M396 180 L414.5 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M411.017 184.156 L419 180 L411.017 175.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="425" y="153" width="101" height="54" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="475.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71" data-w="93">9</text>
+<path d="M531 180 L549.5 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M546.017 184.156 L554 180 L546.017 175.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="560" y="153" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="610.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">6</text>
+<path d="M666 180 L684.5 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M681.017 184.156 L689 180 L681.017 175.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="695" y="153" width="101" height="54" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="745.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="93">10</text>
+<path d="M801 180 L819.5 180" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M816.017 184.156 L824 180 L816.017 175.844 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="830" y="153" width="101" height="54" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="880.5" y="189.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="93">1</text>
+<text x="268" y="40.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">前缀相同，目标不同</text>
+<path d="M268 55 L268 209" fill="none" stroke="#B34812" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="679" y="40.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#365DA3">当前相同，历史不同</text>
+<path d="M679 55 L679 209" fill="none" stroke="#365DA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="479" y="241.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">0 表示句首，1 表示结束</text>
+</svg>

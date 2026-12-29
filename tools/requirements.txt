@@ -1,0 +1,5 @@
+beautifulsoup4==4.15.0
+markdown-it-py==4.4.0
+mdit-py-plugins==0.8.0
+playwright==1.66.1
+PyMuPDF==2.3

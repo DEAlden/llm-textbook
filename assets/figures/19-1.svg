@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 231" width="960" height="231"><title>Qwen4 两种权重分片的总大小</title>
+<rect width="960" height="231" fill="#FAF9F4" rx="12"/>
+<text x="42" y="71.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#123345">16 位为主</text>
+<rect x="238" y="37" width="529.594" height="52" rx="4" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="781.594" y="71.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="start" fill="#006F71">113.647 GB</text>
+<text x="42" y="151.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="start" fill="#123345">8 位为主</text>
+<rect x="238" y="117" width="280.373" height="52" rx="4" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<text x="532.373" y="151.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" text-anchor="start" fill="#365DA3">60.166 GB</text>
+<text x="480" y="212.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">按文件清单逐一相加，每个版本均为 33 个权重分片。</text>
+</svg>

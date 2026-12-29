@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 270" width="960" height="270"><title>对照日期与长度</title>
+<rect width="960" height="270" fill="#FAF9F4" rx="12"/>
+<text x="318" y="41.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">简短回答</text>
+<text x="723" y="41.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">补充说明</text>
+<text x="88" y="120.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">有依据</text>
+<rect x="178" y="74" width="309" height="76" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="120.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="301">恢复日期未定</text>
+<rect x="522" y="74" width="412" height="76" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="728" y="105.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="404">通知仅说明暂停举办，</text>
+<text x="728" y="134.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="404">恢复日期未定。</text>
+<text x="88" y="216.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A">无依据</text>
+<rect x="178" y="170" width="309" height="76" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="332.5" y="216.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="301">下周恢复</text>
+<rect x="522" y="170" width="412" height="76" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="728" y="201.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="404">通知仅说明暂停举办，</text>
+<text x="728" y="230.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="404">下周恢复。</text>
+</svg>

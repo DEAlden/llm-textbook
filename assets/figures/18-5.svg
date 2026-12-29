@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 285" width="960" height="285"><title>不同架构按什么选择</title>
+<rect width="960" height="285" fill="#FAF9F4" rx="12"/>
+<rect x="25" y="32" width="218" height="59" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="134" y="69.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="210">混合专家</text>
+<text x="440" y="70.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">当前位置向量</text>
+<path d="M566 62 L643 62" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M638.356 67.541 L649 62 L638.356 56.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="671" y="32" width="257" height="59" rx="8" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<text x="799.5" y="69.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="249">部分前馈网络</text>
+<rect x="25" y="114" width="218" height="59" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="134" y="151.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="210">稀疏注意力</text>
+<text x="440" y="152.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">查询与索引</text>
+<path d="M566 144 L643 144" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M638.356 149.541 L649 144 L638.356 138.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="671" y="114" width="257" height="59" rx="8" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<text x="799.5" y="151.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="249">部分历史位置</text>
+<rect x="25" y="196" width="218" height="59" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="134" y="233.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="210">条件记忆</text>
+<text x="440" y="234.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">相邻词元组合</text>
+<path d="M566 226 L643 226" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M638.356 231.541 L649 226 L638.356 220.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="671" y="196" width="257" height="59" rx="8" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<text x="799.5" y="233.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="249">参数表中的条目</text>
+</svg>

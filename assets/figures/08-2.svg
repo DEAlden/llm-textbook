@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 248" width="960" height="248"><title>按文档与按词元抽样</title>
+<rect width="960" height="248" fill="#FAF9F4" rx="12"/>
+<text x="103" y="54.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345">文档长度</text>
+<rect x="215" y="21" width="70" height="51" rx="8" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="250" y="54.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="62">100</text>
+<rect x="290" y="21" width="630" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="605" y="54.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="622">900</text>
+<text x="103" y="130.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345">均匀抽词元</text>
+<rect x="215" y="97" width="70" height="51" rx="8" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="250" y="130.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="62">10%</text>
+<rect x="290" y="97" width="630" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="605" y="130.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="622">90%</text>
+<text x="103" y="206.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345">均匀抽文档</text>
+<rect x="215" y="173" width="350" height="51" rx="8" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="390" y="206.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="342">50%</text>
+<rect x="570" y="173" width="350" height="51" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="745" y="206.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="342">50%</text>
+</svg>

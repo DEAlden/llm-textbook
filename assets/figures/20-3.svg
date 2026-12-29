@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 297" width="960" height="297"><title>按问题类型决定下一步</title>
+<rect width="960" height="297" fill="#FAF9F4" rx="12"/>
+<rect x="251" y="26" width="267" height="61" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="384.5" y="64.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="259">明确年度与字段</text>
+<path d="M530 56 L594 56" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M589.356 61.541 L600 56 L589.356 50.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="614" y="26" width="322" height="61" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="775" y="64.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="314">查原文，按字段读取日期</text>
+<path d="M159 147 L232.124 60.58" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M233.355 67.705 L236 56 L224.894 60.546 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="251" y="115" width="267" height="61" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="384.5" y="153.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="259">口语表达，字段不清</text>
+<path d="M530 145 L594 145" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M589.356 150.541 L600 145 L589.356 139.459 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="614" y="115" width="322" height="61" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="775" y="153.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="314">整理请求，再核对字段</text>
+<path d="M159 149 L230.008 145.311" fill="none" stroke="#365DA3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M225.658 151.086 L236 145 L225.083 140.018 Z" fill="#365DA3" stroke="#365DA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="251" y="204" width="267" height="61" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="384.5" y="242.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="259">条款冲突或材料缺失</text>
+<path d="M530 234 L594 234" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M589.356 239.541 L600 234 L589.356 228.459 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="614" y="204" width="322" height="61" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="775" y="242.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="314">指出冲突或请求补充材料</text>
+<path d="M159 151 L231.919 229.601" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M224.699 229.966 L236 234 L232.823 222.428 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="22" y="116" width="126" height="65" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="85" y="156.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345" data-w="118">原问题</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 273" width="960" height="273"><title>模型和预算的交叉对照</title>
+<rect width="960" height="273" fill="#FAF9F4" rx="12"/>
+<text x="360" y="57.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">短预算</text>
+<rect x="194" y="91" width="328" height="71" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="358" y="134.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="320">已有观测</text>
+<rect x="194" y="174" width="328" height="71" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="358" y="217.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="320">需要补测</text>
+<text x="714" y="57.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">长预算</text>
+<rect x="548" y="91" width="328" height="71" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="712" y="134.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="320">需要补测</text>
+<rect x="548" y="174" width="328" height="71" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="712" y="217.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="320">已有观测</text>
+<text x="100" y="133.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">版本甲</text>
+<text x="100" y="216.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">版本乙</text>
+</svg>

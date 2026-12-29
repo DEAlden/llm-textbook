@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 264" width="960" height="264"><title>逐位置的预测目标</title>
+<rect width="960" height="264" fill="#FAF9F4" rx="12"/>
+<text x="86" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345">模型输入</text>
+<text x="86" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#123345">训练目标</text>
+<rect x="167" y="35" width="141" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="237.5" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="133">句首</text>
+<path d="M237 104 L237 153" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M231.459 148.356 L237 159 L242.541 148.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="321" y="35" width="141" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="391.5" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="133">人民</text>
+<path d="M391 104 L391 153" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M385.459 148.356 L391 159 L396.541 148.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="167" y="170" width="141" height="58" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="237.5" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="133">人民</text>
+<rect x="475" y="35" width="141" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="545.5" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="133">行使</text>
+<path d="M545 104 L545 153" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M539.459 148.356 L545 159 L550.541 148.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="321" y="170" width="141" height="58" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="391.5" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="133">行使</text>
+<rect x="629" y="35" width="141" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="699.5" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="133">国家</text>
+<path d="M699 104 L699 153" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M693.459 148.356 L699 159 L704.541 148.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="475" y="170" width="141" height="58" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="545.5" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="133">国家</text>
+<rect x="783" y="35" width="141" height="58" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="853.5" y="72.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="133">权力</text>
+<path d="M853 104 L853 153" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M847.459 148.356 L853 159 L858.541 148.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="629" y="170" width="141" height="58" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="699.5" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#B34812" data-w="133">权力</text>
+<rect x="783" y="170" width="141" height="58" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="853.5" y="207.75" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="133">结束</text>
+</svg>

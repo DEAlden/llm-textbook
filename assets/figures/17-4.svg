@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 262" width="960" height="262"><title>更新局部分子和分母</title>
+<rect width="960" height="262" fill="#FAF9F4" rx="12"/>
+<rect x="26" y="24" width="249" height="74" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="150.5" y="54.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="241">第一块分数</text>
+<text x="150.5" y="83.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="241">1，0</text>
+<rect x="26" y="152" width="249" height="74" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="150.5" y="182.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="241">第二块分数</text>
+<text x="150.5" y="211.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="241">3，−2</text>
+<path d="M284 62 L349 62" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M344.356 67.541 L355 62 L344.356 56.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="367" y="31" width="254" height="62" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="494" y="69.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="246">旧项乘 exp(−2)</text>
+<path d="M634 62 L704.008 108.672" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M697.07 110.706 L709 112 L703.217 101.485 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M284 190 L349 190" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M344.356 195.541 L355 190 L344.356 184.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="367" y="159" width="254" height="62" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="494" y="197.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="246">新项减 3 后取指数</text>
+<path d="M634 190 L703.946 145.234" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M703.022 152.405 L709 142 L697.048 143.07 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="721" y="79" width="212" height="95" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="827" y="119.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="204">合并后相除</text>
+<text x="827" y="149.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="204">约 1.088737</text>
+</svg>

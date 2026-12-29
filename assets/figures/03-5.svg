@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 336" width="960" height="336"><title>中心差分误差随步长变化</title>
+<rect width="960" height="336" fill="#FAF9F4" rx="12"/>
+<path d="M100 257 L910 257" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="264.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-12</text>
+<path d="M100 217 L910 217" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="224.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-10</text>
+<path d="M100 177 L910 177" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="184.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-8</text>
+<path d="M100 137 L910 137" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="144.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-6</text>
+<path d="M100 97 L910 97" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="104.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-4</text>
+<path d="M100 57 L910 57" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="64.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">-2</text>
+<path d="M100 257 L100 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="100" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-13</text>
+<path d="M235 257 L235 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="235" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-11</text>
+<path d="M370 257 L370 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="370" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-9</text>
+<path d="M505 257 L505 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="505" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-7</text>
+<path d="M640 257 L640 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="640" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-5</text>
+<path d="M775 257 L775 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="775" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-3</text>
+<path d="M910 257 L910 263" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="910" y="289.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">-1</text>
+<path d="M100 57 L100 257" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M100 257 L910 257" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="505" y="327.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#123345">步长的常用对数</text>
+<text x="100" y="37.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">最大绝对误差的常用对数</text>
+<path d="M910 75.208 L842.5 115.185 L775 155.185 L707.5 195.184 L640 233.218 L572.5 216.927 L505 202.394 L437.5 178.414 L370 161.359 L302.5 139.374 L235 117.369 L167.5 99.494 L100 77.341" fill="none" stroke="#006F71" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="910" cy="75.208" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="842.5" cy="115.185" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="775" cy="155.185" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="707.5" cy="195.184" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="640" cy="233.218" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="572.5" cy="216.927" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="505" cy="202.394" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="437.5" cy="178.414" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="370" cy="161.359" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="302.5" cy="139.374" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="235" cy="117.369" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="167.5" cy="99.494" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="100" cy="77.341" r="5" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="640" cy="233.218" r="7" fill="#B34812" stroke="#FFFFFF" stroke-width="2"/>
+<text x="606" y="175.268" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" fill="#B34812">步长 0.00001</text>
+<path d="M640 233 L602.875 197" fill="none" stroke="#B34812" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 274" width="960" height="274"><title>四层一组的混合结构</title>
+<rect width="960" height="274" fill="#FAF9F4" rx="12"/>
+<rect x="32" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="54.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="76.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="99.2" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="121.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="144" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="166.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="188.8" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="211.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="233.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="256" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="278.4" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="300.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="323.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="345.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="368" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="390.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="412.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="435.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="457.6" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="480" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="502.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="524.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="547.2" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="569.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="592" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="614.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="636.8" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="659.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="681.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="704" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="726.4" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="748.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="771.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="793.6" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="816" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="838.4" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="860.8" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="883.2" y="32" width="19" height="49" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="905.6" y="32" width="19" height="49" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="75" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<text x="164.6" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">2</text>
+<text x="254.2" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">3</text>
+<text x="343.8" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">4</text>
+<text x="433.4" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">5</text>
+<text x="523" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">6</text>
+<text x="612.6" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">7</text>
+<text x="702.2" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">8</text>
+<text x="791.8" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">9</text>
+<text x="881.4" y="114" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#455E6A">10</text>
+<path d="M27 87 L27 137" fill="none" stroke="#006F71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M120 83 L416 137" fill="none" stroke="#006F71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="30" y="141" width="92" height="66" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="76" y="181.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71" data-w="84">线性</text>
+<rect x="128" y="141" width="92" height="66" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="174" y="181.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71" data-w="84">线性</text>
+<rect x="226" y="141" width="92" height="66" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="272" y="181.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71" data-w="84">线性</text>
+<rect x="324" y="141" width="92" height="66" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="370" y="181.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812" data-w="84">稀疏</text>
+<text x="219" y="240.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">第一组的四层</text>
+<text x="674" y="181.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">稀疏选择预算为 512 个块</text>
+<text x="674" y="224.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">每层另有专家分支</text>
+</svg>

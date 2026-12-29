@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 239" width="960" height="239"><title>线性映射的反向传播</title>
+<rect width="960" height="239" fill="#FAF9F4" rx="12"/>
+<rect x="35" y="28" width="220" height="61" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="145" y="67.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="212">输入 h</text>
+<text x="145" y="123.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1 × d</text>
+<rect x="368" y="28" width="220" height="61" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="478" y="67.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="212">分数 z</text>
+<text x="478" y="123.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1 × V</text>
+<rect x="703" y="28" width="220" height="61" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="813" y="67.25" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#006F71" data-w="212">梯度 g</text>
+<text x="813" y="123.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1 × V</text>
+<path d="M264 59 L353 59" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M348.356 64.541 L359 59 L348.356 53.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M694 59 L604 59" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M608.644 53.459 L598 59 L608.644 64.541 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="311" y="37.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#006F71">乘 W</text>
+<text x="644" y="37.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#B34812">反传</text>
+<rect x="44" y="153" width="397" height="59" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="242.5" y="190.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="389">输入梯度    gWᵀ        1 × d</text>
+<rect x="521" y="153" width="396" height="59" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="719" y="190.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="388">参数梯度    hᵀg        d × V</text>
+</svg>

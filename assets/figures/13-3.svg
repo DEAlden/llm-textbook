@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 336" width="960" height="336"><title>初试日期的正文与带年份检索</title>
+<rect width="960" height="336" fill="#FAF9F4" rx="12"/>
+<text x="233" y="36.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">只检索正文</text>
+<text x="24" y="83.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#B34812">1   2027 初试</text>
+<rect x="179" y="66" width="194.845" height="20" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="383.845" y="83.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#B34812">2.564</text>
+<text x="24" y="126.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">2   2027 报名</text>
+<rect x="179" y="109" width="101.616" height="20" rx="3" fill="#455E6A" stroke="none" stroke-width="1.5"/>
+<text x="290.616" y="126.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">1.337</text>
+<text x="24" y="169.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">3   2027 预报名</text>
+<rect x="179" y="152" width="98.808" height="20" rx="3" fill="#455E6A" stroke="none" stroke-width="1.5"/>
+<text x="287.808" y="169.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">1.300</text>
+<text x="24" y="212.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">4   2024 初试</text>
+<rect x="179" y="195" width="87.105" height="20" rx="3" fill="#455E6A" stroke="none" stroke-width="1.5"/>
+<text x="276.105" y="212.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">1.146</text>
+<text x="24" y="255.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">5   2025 初试</text>
+<rect x="179" y="238" width="87.105" height="20" rx="3" fill="#455E6A" stroke="none" stroke-width="1.5"/>
+<text x="276.105" y="255.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">1.146</text>
+<text x="24" y="298.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006F71">6   2026 初试</text>
+<rect x="179" y="281" width="87.105" height="20" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="276.105" y="298.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#006F71">1.146</text>
+<text x="710" y="36.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">限制招生年度</text>
+<text x="501" y="83.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006F71">1   2026 初试</text>
+<rect x="656" y="66" width="87.105" height="20" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="753.105" y="83.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#006F71">1.146</text>
+<text x="501" y="126.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">2   2026 报名</text>
+<text x="666" y="126.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">0.000</text>
+<text x="501" y="169.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#455E6A">3   2026 预报名</text>
+<text x="666" y="169.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#455E6A">0.000</text>
+<path d="M472 32 L472 302" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="539" y="224" width="361" height="68" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="719.5" y="265.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71" data-w="353">目标为 2026 年招生的初试</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 299" width="960" height="299"><title>图文对比的两个方向</title>
+<rect width="960" height="299" fill="#FAF9F4" rx="12"/>
+<text x="234" y="43.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">图像找文字</text>
+<text x="110" y="154.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="end" fill="#455E6A">图像 1</text>
+<text x="185.5" y="99.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="122">文字 1</text>
+<rect x="124" y="113" width="119" height="61" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="183.5" y="152.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#006F71" data-w="111">5</text>
+<text x="308.5" y="99.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="122">文字 2</text>
+<rect x="247" y="113" width="119" height="61" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="152.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="111">3</text>
+<text x="110" y="219.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="end" fill="#455E6A">图像 2</text>
+<rect x="124" y="178" width="119" height="61" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="183.5" y="217.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="111">0</text>
+<rect x="247" y="178" width="119" height="61" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="306.5" y="217.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#006F71" data-w="111">4</text>
+<path d="M384 144 L433 144" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M428.356 149.541 L439 144 L428.356 138.459 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M384 209 L433 209" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M428.356 214.541 L439 209 L428.356 203.459 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="719" y="43.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">文字找图像（按列）</text>
+<text x="595" y="154.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="end" fill="#455E6A">图像 1</text>
+<text x="670.5" y="99.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="122">文字 1</text>
+<rect x="609" y="113" width="119" height="61" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="668.5" y="152.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#006F71" data-w="111">5</text>
+<text x="793.5" y="99.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="122">文字 2</text>
+<rect x="732" y="113" width="119" height="61" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="791.5" y="152.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="111">3</text>
+<text x="595" y="219.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="end" fill="#455E6A">图像 2</text>
+<rect x="609" y="178" width="119" height="61" rx="4" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="668.5" y="217.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="111">0</text>
+<rect x="732" y="178" width="119" height="61" rx="4" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="791.5" y="217.6" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="#006F71" data-w="111">4</text>
+<path d="M669 249 L669 278" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M663.459 273.356 L669 284 L674.541 273.356 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M792 249 L792 278" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M786.459 273.356 L792 284 L797.541 273.356 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="246" y="273.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">分别按行归一化</text>
+<path d="M471 27 L471 271" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

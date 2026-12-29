@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 272" width="960" height="272"><title>占位符与缺失片段</title>
+<rect width="960" height="272" fill="#FAF9F4" rx="12"/>
+<text x="88" y="59.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">原文</text>
+<rect x="174" y="25" width="145" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="246.5" y="59.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="137">报告会</text>
+<rect x="326" y="25" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="398.5" y="59.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">改在</text>
+<rect x="478" y="25" width="145" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="550.5" y="59.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">周五</text>
+<rect x="630" y="25" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="702.5" y="59.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">下午</text>
+<rect x="782" y="25" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="854.5" y="59.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">举行</text>
+<text x="88" y="144.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">模型输入</text>
+<rect x="174" y="110" width="145" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="246.5" y="144.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="137">占位符甲</text>
+<rect x="326" y="110" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="398.5" y="144.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">改在</text>
+<rect x="478" y="110" width="145" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="550.5" y="144.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">占位符乙</text>
+<rect x="630" y="110" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="702.5" y="144.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">下午</text>
+<rect x="782" y="110" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="854.5" y="144.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">举行</text>
+<text x="88" y="229.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">目标序列</text>
+<rect x="174" y="195" width="145" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="246.5" y="229.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="137">占位符甲</text>
+<rect x="326" y="195" width="145" height="53" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="398.5" y="229.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="137">报告会</text>
+<rect x="478" y="195" width="145" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="550.5" y="229.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">占位符乙</text>
+<rect x="630" y="195" width="145" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="702.5" y="229.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="137">周五</text>
+<rect x="782" y="195" width="145" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="854.5" y="229.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="137">末尾占位符</text>
+</svg>

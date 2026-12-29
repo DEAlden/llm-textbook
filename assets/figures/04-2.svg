@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 317" width="960" height="317"><title>异或分类与非线性变换</title>
+<rect width="960" height="317" fill="#FAF9F4" rx="12"/>
+<text x="237" y="40.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">原始坐标 (x, n)</text>
+<path d="M105 254 L392 254" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M387.356 259.541 L398 254 L387.356 248.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M105 254 L105 64" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M110.541 68.644 L105 58 L99.459 68.644 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="87" y="277.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">0</text>
+<text x="334" y="287.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<text x="82" y="100.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<path d="M105 254 L334 93" fill="none" stroke="#B34812" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M105 93 L334 254" fill="none" stroke="#006F71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="331" y="74.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">禁止</text>
+<text x="164" y="99.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">允许</text>
+<text x="150" y="282.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#B34812">禁止</text>
+<text x="343" y="230.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">允许</text>
+<rect x="95" y="244" width="20" height="20" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="334" cy="254" r="11" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="105" cy="93" r="11" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="324" y="83" width="20" height="20" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="717" y="40.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="650" text-anchor="middle" fill="#123345">变换后的坐标 (r₁, r₂)</text>
+<path d="M585 254 L872 254" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M867.356 259.541 L878 254 L867.356 248.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M585 254 L585 64" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M590.541 68.644 L585 58 L579.459 68.644 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="567" y="277.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">0</text>
+<text x="814" y="287.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<text x="562" y="100.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">1</text>
+<path d="M585 173.5 L699.5 254" fill="none" stroke="#123345" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="802" y="142.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">允许</text>
+<text x="663" y="110.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#006F71">允许</text>
+<text x="625" y="289.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#B34812">两点重合</text>
+<rect x="575" y="244" width="20" height="20" rx="2" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="814" cy="254" r="11" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="585" cy="93" r="11" fill="#006F71" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M474 34 L474 278" fill="none" stroke="#B5C7C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

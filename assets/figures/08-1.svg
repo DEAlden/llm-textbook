@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 251" width="960" height="251"><title>先划分来源，再生成训练块</title>
+<rect width="960" height="251" fill="#FAF9F4" rx="12"/>
+<rect x="19" y="22" width="141" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="89.5" y="57.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="133">原文 A</text>
+<path d="M166 49 L261.065 63.119" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M255.657 67.918 L267 64 L257.286 56.955 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="19" y="98" width="141" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="89.5" y="133.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="133">转载 A′</text>
+<path d="M166 125 L261.103 107.109" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M257.564 113.414 L267 106 L255.515 102.522 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="19" y="174" width="141" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="89.5" y="209.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="133">原文 B</text>
+<path d="M166 201 L261 200.059" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M256.411 205.646 L267 200 L256.302 194.564 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="278" y="39" width="149" height="91" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="352.5" y="77.54" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="141">同组</text>
+<text x="352.5" y="108.26" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="141">保留一份</text>
+<rect x="278" y="173" width="149" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="352.5" y="208.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="141">独立来源</text>
+<path d="M437 83 L517 83" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M512.356 88.541 L523 83 L512.356 77.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="534" y="56" width="135" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="601.5" y="91.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="127">训练集</text>
+<path d="M681 83 L724 83" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M719.356 88.541 L730 83 L719.356 77.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="744" y="56" width="42" height="55" rx="4" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="793" y="56" width="42" height="55" rx="4" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="842" y="56" width="42" height="55" rx="4" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<rect x="891" y="56" width="42" height="55" rx="4" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<path d="M437 200 L517 200" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M512.356 205.541 L523 200 L512.356 194.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="534" y="173" width="135" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="601.5" y="208.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="127">验证集</text>
+<path d="M681 200 L724 200" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M719.356 205.541 L730 200 L719.356 194.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="744" y="173" width="42" height="55" rx="4" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="793" y="173" width="42" height="55" rx="4" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<rect x="842" y="173" width="42" height="55" rx="4" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="839" y="33.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">分别分块</text>
+</svg>

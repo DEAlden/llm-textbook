@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 304" width="960" height="304"><title>允许内部结点同时作为终点</title>
+<rect width="960" height="304" fill="#FAF9F4" rx="12"/>
+<rect x="22" y="113" width="105" height="64" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="74.5" y="152.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#123345" data-w="97">开始</text>
+<path d="M132 145 L221.689 58.173" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M222.207 65.385 L226 54 L214.498 57.422 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="236" y="30" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="282.5" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">通</text>
+<path d="M343 54 L416 54" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M411.356 59.541 L422 54 L411.356 48.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="430" y="30" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="476.5" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">过</text>
+<path d="M477 86 L477 113" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M471.459 108.356 L477 119 L482.541 108.356 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="477" y="146.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">可结束</text>
+<path d="M132 145 L220.358 176.959" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M214.106 180.591 L226 179 L217.876 170.169 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="236" y="155" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="282.5" y="189.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">退</text>
+<path d="M343 179 L416 179" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M411.356 184.541 L422 179 L411.356 173.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="430" y="155" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="476.5" y="189.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">回</text>
+<path d="M477 211 L477 238" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M471.459 233.356 L477 244 L482.541 233.356 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="477" y="271.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">可结束</text>
+<path d="M531 54 L610 54" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M605.356 59.541 L616 54 L605.356 48.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="625" y="30" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="671.5" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">复</text>
+<path d="M727 54 L788 54" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M783.356 59.541 L794 54 L783.356 48.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="802" y="30" width="93" height="52" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="848.5" y="64.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="85">核</text>
+<path d="M849 86 L849 113" fill="none" stroke="#B34812" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M843.459 108.356 L849 119 L854.541 108.356 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="849" y="146.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#B34812">可结束</text>
+<text x="748" y="236.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">“通过”也能继续生成</text>
+</svg>

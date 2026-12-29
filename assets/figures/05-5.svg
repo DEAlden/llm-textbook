@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 309" width="960" height="309"><title>按列拼接注意力头</title>
+<rect width="960" height="309" fill="#FAF9F4" rx="12"/>
+<text x="93" y="48.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">头 1</text>
+<rect x="26" y="76" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="95" y="76" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="26" y="137" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="95" y="137" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="26" y="198" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="95" y="198" width="63" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="261" y="48.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">头 2</text>
+<rect x="194" y="76" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="263" y="76" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="194" y="137" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="263" y="137" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="194" y="198" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="263" y="198" width="63" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<path d="M344 162 L393 162" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M388.356 167.541 L399 162 L388.356 156.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="372" y="121.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">拼接</text>
+<rect x="420" y="76" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="477" y="76" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="534" y="76" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="591" y="76" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="420" y="137" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="477" y="137" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="534" y="137" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="591" y="137" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="420" y="198" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="477" y="198" width="52" height="55" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<rect x="534" y="198" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<rect x="591" y="198" width="52" height="55" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="530" y="48.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">行数保持不变</text>
+<path d="M657 162 L754 162" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M749.356 167.541 L760 162 L749.356 156.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="707" y="121.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">乘 Wₒ</text>
+<rect x="775" y="76" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="831" y="76" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="887" y="76" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="775" y="137" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="831" y="137" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="887" y="137" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="775" y="198" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="831" y="198" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<rect x="887" y="198" width="52" height="55" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="855" y="48.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">输出</text>
+<text x="93" y="287.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">3 × 2</text>
+<text x="261" y="287.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">3 × 2</text>
+<text x="530" y="287.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">3 × 4</text>
+<text x="855" y="287.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#455E6A">3 × 3</text>
+</svg>

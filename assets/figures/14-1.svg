@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 222" width="960" height="222"><title>工具调用的执行路径</title>
+<rect width="960" height="222" fill="#FAF9F4" rx="12"/>
+<rect x="30" y="37" width="186" height="66" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="123" y="79.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#006F71" data-w="178.0">模型</text>
+<path d="M221 70 L256 70" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M251.356 75.541 L262 70 L251.356 64.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="123" y="148.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">提出操作与参数</text>
+<text x="123" y="182.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">未产生外部结果</text>
+<rect x="268" y="37" width="186" height="66" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="361" y="79.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="178.0">应用</text>
+<path d="M459 70 L494 70" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M489.356 75.541 L500 70 L489.356 64.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="361" y="148.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">核对任务和权限</text>
+<text x="361" y="182.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">检查字段与取值</text>
+<rect x="506" y="37" width="186" height="66" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="599" y="79.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#B34812" data-w="178.0">工具</text>
+<path d="M697 70 L732 70" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M727.356 75.541 L738 70 L727.356 64.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="599" y="148.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">访问指定材料</text>
+<text x="599" y="182.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">执行日期运算</text>
+<rect x="744" y="37" width="186" height="66" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="837" y="79.1" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#123345" data-w="178.0">返回记录</text>
+<text x="837" y="148.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">证据、结果与状态</text>
+<text x="837" y="182.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A" data-w="212.0">由程序保存</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 276" width="960" height="276"><title>计算第三行的加权和</title>
+<rect width="960" height="276" fill="#FAF9F4" rx="12"/>
+<text x="98" y="45.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">权重 a₃ⱼ</text>
+<text x="314" y="45.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">值 vⱼ</text>
+<text x="584" y="45.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">各自的贡献</text>
+<text x="839" y="45.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">相加后的输出</text>
+<rect x="22" y="72" width="152" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="98" y="105.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="144">0.6652</text>
+<text x="201" y="106.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">×</text>
+<rect x="235" y="72" width="144" height="51" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="307" y="105.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="136">(2, 0)</text>
+<text x="418" y="106.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">=</text>
+<rect x="469" y="72" width="224" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="581" y="105.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="216">(1.3305, 0)</text>
+<rect x="22" y="137" width="152" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="98" y="170.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="144">0.2447</text>
+<text x="201" y="171.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">×</text>
+<rect x="235" y="137" width="144" height="51" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="307" y="170.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="136">(0, 2)</text>
+<text x="418" y="171.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">=</text>
+<rect x="469" y="137" width="224" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="581" y="170.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="216">(0, 0.4895)</text>
+<rect x="22" y="202" width="152" height="51" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="98" y="235.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="144">0.0900</text>
+<text x="201" y="236.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">×</text>
+<rect x="235" y="202" width="144" height="51" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="307" y="235.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#B34812" data-w="136">(2, 2)</text>
+<text x="418" y="236.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#455E6A">=</text>
+<rect x="469" y="202" width="224" height="51" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="581" y="235.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="216">(0.1801, 0.1801)</text>
+<path d="M701 96 H717 V226 H701" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M717 161 L741 161" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M736.356 166.541 L747 161 L736.356 155.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="754" y="116" width="183" height="92" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="845.5" y="155.33" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="175">第一维  1.5105</text>
+<text x="845.5" y="184.77" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="175">第二维  0.6695</text>
+</svg>

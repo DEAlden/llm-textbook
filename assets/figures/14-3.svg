@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 334" width="960" height="334"><title>工具调用的状态转移</title>
+<rect width="960" height="334" fill="#FAF9F4" rx="12"/>
+<rect x="26" y="94" width="150" height="63" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="101" y="133.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="142">读取材料</text>
+<path d="M183 126 L270 126" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M265.356 131.541 L276 126 L265.356 120.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="286" y="94" width="150" height="63" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="361" y="133.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="142">评估证据</text>
+<path d="M443 126 L546 126" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M541.356 131.541 L552 126 L541.356 120.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="562" y="94" width="150" height="63" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="637" y="133.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="142">执行计算</text>
+<path d="M719 126 L773 126" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M768.356 131.541 L779 126 L768.356 120.459 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="789" y="94" width="150" height="63" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="864" y="133.9" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#006F71" data-w="142">返回结果</text>
+<text x="502" y="103.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#006F71">充分</text>
+<path d="M360 84 V49 H101 V69" fill="none" stroke="#006F71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M101 69 L101 81" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M95.459 76.356 L101 87 L106.541 76.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="228" y="31.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#006F71">可补充的缺失信息</text>
+<path d="M359 167 L358.07 247" fill="none" stroke="#B34812" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M352.583 242.292 L358 253 L363.665 242.421 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="417" y="228.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#B34812">证据矛盾</text>
+<rect x="267" y="261" width="182" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="358" y="295.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="174">报告冲突</text>
+<path d="M359 167 L632.266 251.233" fill="none" stroke="#B34812" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M626.196 255.16 L638 253 L629.461 244.569 Z" fill="#B34812" stroke="#B34812" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="598" y="228.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#B34812">任务含糊</text>
+<rect x="547" y="261" width="182" height="53" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="638" y="295.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="174">询问条件</text>
+<path d="M103 165 L103 248" fill="none" stroke="#455E6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M97.459 243.356 L103 254 L108.541 243.356 Z" fill="#455E6A" stroke="#455E6A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="166" y="225.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">超出预算</text>
+<rect x="26" y="261" width="156" height="53" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="104" y="295.55" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#455E6A" data-w="148">停止调用</text>
+</svg>

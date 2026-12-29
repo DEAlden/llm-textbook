@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 302" width="960" height="302"><title>投机采样概率守恒</title>
+<rect width="960" height="302" fill="#FAF9F4" rx="12"/>
+<text x="108" y="54.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">目标概率</text>
+<rect x="225" y="24" width="412" height="45" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="431" y="54.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="404.0">0.6</text>
+<rect x="639" y="24" width="205" height="45" rx="4" fill="#365DA3" stroke="none" stroke-width="1.6"/>
+<text x="741.5" y="54.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.0">0.3</text>
+<rect x="846" y="24" width="67" height="45" rx="4" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="879.5" y="54.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="59.0">0.1</text>
+<text x="108" y="115.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">草稿概率</text>
+<rect x="225" y="85" width="205" height="45" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="327.5" y="115.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.0">0.3</text>
+<rect x="432" y="85" width="343" height="45" rx="4" fill="#365DA3" stroke="none" stroke-width="1.6"/>
+<text x="603.5" y="115.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="335.0">0.5</text>
+<rect x="777" y="85" width="136" height="45" rx="4" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="845" y="115.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="128.0">0.2</text>
+<text x="108" y="176.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">直接接受</text>
+<rect x="225" y="146" width="205" height="45" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="327.5" y="176.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.0">0.3</text>
+<rect x="432" y="146" width="205" height="45" rx="4" fill="#365DA3" stroke="none" stroke-width="1.6"/>
+<text x="534.5" y="176.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.0">0.3</text>
+<rect x="639" y="146" width="67" height="45" rx="4" fill="#B34812" stroke="none" stroke-width="1.6"/>
+<text x="672.5" y="176.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="59.0">0.1</text>
+<text x="724" y="173.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#455E6A">共 0.7</text>
+<text x="108" y="237.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345">修正质量</text>
+<rect x="225" y="207" width="205" height="45" rx="4" fill="#006F71" stroke="none" stroke-width="1.6"/>
+<text x="327.5" y="237.2" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#FFFFFF" data-w="197.0">0.3</text>
+<text x="448" y="234.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#455E6A">共 0.3</text>
+<text x="480" y="283.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">同色表示同一词元，按颜色累加下两行即可得到目标分布。</text>
+</svg>

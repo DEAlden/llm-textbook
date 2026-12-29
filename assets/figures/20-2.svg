@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 247" width="960" height="247"><title>第 12 道开发题的候选分数</title>
+<rect width="960" height="247" fill="#FAF9F4" rx="12"/>
+<text x="130" y="39.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">日期</text>
+<text x="379" y="39.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">对数概率</text>
+<text x="680" y="39.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">候选内的概率</text>
+<text x="130" y="97.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345">2026-12-19</text>
+<text x="377" y="97.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A">-4.365</text>
+<rect x="484" y="74" width="43.539" height="30" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<text x="544.539" y="97.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#006F71">0.120</text>
+<text x="130" y="167.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#123345">2026-12-20</text>
+<text x="377" y="167.4" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#455E6A">-2.375</text>
+<rect x="484" y="144" width="318.461" height="30" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<text x="819.461" y="167.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#B34812">0.880</text>
+<text x="480" y="225.35" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">第一行是条文中的首日，第二行是模型选中的末日。</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 261" width="960" height="261"><title>五篇的学习次序</title>
+<rect width="960" height="261" fill="#FAF9F4" rx="12"/>
+<rect x="23" y="29" width="268" height="83" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="157" y="63.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="260">一　语言与概率</text>
+<text x="157" y="93.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="260">用什么表示上文</text>
+<rect x="346" y="29" width="268" height="83" rx="8" fill="#E4ECFB" stroke="none" stroke-width="1.6"/>
+<text x="480" y="63.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="260">二　模型与训练</text>
+<text x="480" y="93.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#365DA3" data-w="260">怎样从文本学习</text>
+<rect x="669" y="29" width="268" height="83" rx="8" fill="#FDE8D4" stroke="none" stroke-width="1.6"/>
+<text x="803" y="63.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="260">三　生成与反馈</text>
+<text x="803" y="93.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#B34812" data-w="260">怎样选择答案</text>
+<rect x="669" y="150" width="268" height="83" rx="8" fill="#EEF2F3" stroke="none" stroke-width="1.6"/>
+<text x="803" y="184.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="260">四　证据与评测</text>
+<text x="803" y="214.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#123345" data-w="260">怎样核对答案</text>
+<rect x="346" y="150" width="268" height="83" rx="8" fill="#DCF1EB" stroke="none" stroke-width="1.6"/>
+<text x="480" y="184.83" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="260">五　模型与系统</text>
+<text x="480" y="214.27" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#006F71" data-w="260">怎样控制资源</text>
+<path d="M298 70 L331 70" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M326.356 75.541 L337 70 L326.356 64.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M621 70 L654 70" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M649.356 75.541 L660 70 L649.356 64.459 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M803 117 L803 139" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M797.459 134.356 L803 145 L808.541 134.356 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M659 190 L627 190" fill="none" stroke="#006F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M631.644 184.459 L621 190 L631.644 195.541 Z" fill="#006F71" stroke="#006F71" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="158" y="180.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">贯穿全书的检查</text>
+<text x="158" y="223.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#006F71">条件、计算与证据</text>
+</svg>

@@ -1,0 +1,38 @@
+[
+  {
+    "year": 2020,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/201908/20190819/1814520332.html",
+    "enroll_article": 19,
+    "exam_article": 31,
+    "registration": "网上报名时间为2019年10月10日至10月31日",
+    "pre": "网上预报名时间为2019年9月24日至9月27日",
+    "exam": "初试时间为2019年12月21日至22日"
+  },
+  {
+    "year": 2021,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202009/20200904/1972918872.html",
+    "enroll_article": 19,
+    "exam_article": 31,
+    "registration": "网上报名时间为2020年10月10日至10月31日",
+    "pre": "网上预报名时间为2020年9月24日至9月27日",
+    "exam": "初试时间为2020年12月26日至27日"
+  },
+  {
+    "year": 2022,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202109/20210903/2105941509.html",
+    "enroll_article": 19,
+    "exam_article": 31,
+    "registration": "网上报名时间为2021年10月5日至10月25日",
+    "pre": "网上预报名时间为2021年9月24日至9月27日",
+    "exam": "初试时间为2021年12月25日至26日"
+  },
+  {
+    "year": 2023,
+    "url": "https://yz.chsi.com.cn/kyzx/jybzc/202209/20220906/2215398338.html",
+    "enroll_article": 19,
+    "exam_article": 31,
+    "registration": "网上报名时间为2022年10月5日至10月25日",
+    "pre": "网上预报名时间为2022年9月24日至9月27日",
+    "exam": "初试时间为2022年12月24日至25日"
+  }
+]

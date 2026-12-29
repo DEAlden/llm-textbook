@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 345" width="960" height="345"><title>可见范围与末次损失</title>
+<rect width="960" height="345" fill="#FAF9F4" rx="12"/>
+<path d="M104 261 L884 261" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="91" y="268.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">0.1</text>
+<path d="M104 212.19 L884 212.19" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="91" y="219.89" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">0.15</text>
+<path d="M104 163.381 L884 163.381" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="91" y="171.081" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">0.2</text>
+<path d="M104 114.571 L884 114.571" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="91" y="122.271" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">0.25</text>
+<path d="M104 65.762 L884 65.762" fill="none" stroke="#D8E1E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="91" y="73.462" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#455E6A">0.3</text>
+<path d="M234 261 L234 267" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="234" y="293.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">只看自己</text>
+<path d="M494 261 L494 267" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="494" y="293.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">再看前一项</text>
+<path d="M754 261 L754 267" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="754" y="293.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">完整前缀</text>
+<path d="M104 56 L104 261" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M104 261 L884 261" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="494" y="331.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="middle" fill="#123345">第 160 次更新后的窗口设置</text>
+<text x="104" y="36.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#123345">平均损失（纳特）</text>
+<path d="M140.4 87.962 L327.6 87.962" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="195" cy="87.361" r="6" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="234" cy="87.581" r="6" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="273" cy="87.495" r="6" fill="#365DA3" stroke="none" stroke-width="2"/>
+<text x="234" y="117.764" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">下界 0.2773</text>
+<path d="M400.4 223.29 L587.6 223.29" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="455" cy="222.403" r="6" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="494" cy="222.759" r="6" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="222.751" r="6" fill="#365DA3" stroke="none" stroke-width="2"/>
+<text x="494" y="208.188" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">下界 0.1386</text>
+<path d="M660.4 223.29 L847.6 223.29" fill="none" stroke="#455E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="715" cy="222.858" r="6" fill="#006F71" stroke="none" stroke-width="2"/>
+<circle cx="754" cy="222.605" r="6" fill="#B34812" stroke="none" stroke-width="2"/>
+<circle cx="793" cy="222.699" r="6" fill="#365DA3" stroke="none" stroke-width="2"/>
+<text x="754" y="208.188" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#455E6A">下界 0.1386</text>
+</svg>

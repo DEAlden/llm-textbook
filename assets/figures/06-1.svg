@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 960 300" width="960" height="300"><title>三种可见范围</title>
+<rect width="960" height="300" fill="#FAF9F4" rx="12"/>
+<text x="160" y="43.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">编码器自注意力</text>
+<rect x="52" y="68" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="76" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="107" y="68" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="131" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="162" y="68" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="217" y="68" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="241" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="52" y="110" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="76" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="107" y="110" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="131" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="162" y="110" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="217" y="110" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="241" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="52" y="152" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="76" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="107" y="152" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="131" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="162" y="152" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="217" y="152" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="241" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="52" y="194" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="76" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="107" y="194" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="131" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="162" y="194" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="217" y="194" width="49" height="36" rx="3" fill="#006F71" stroke="none" stroke-width="1.5"/>
+<circle cx="241" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="160" y="269.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">原句内部全部可见</text>
+<text x="480" y="43.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">解码器自注意力</text>
+<rect x="372" y="68" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="396" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="427" y="68" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="68" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="537" y="68" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="372" y="110" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="396" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="427" y="110" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="451" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="482" y="110" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="537" y="110" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="372" y="152" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="396" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="427" y="152" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="451" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="482" y="152" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="506" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="537" y="152" width="49" height="36" rx="3" fill="#EEF2F3" stroke="none" stroke-width="1.5"/>
+<rect x="372" y="194" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="396" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="427" y="194" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="451" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="482" y="194" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="506" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="537" y="194" width="49" height="36" rx="3" fill="#365DA3" stroke="none" stroke-width="1.5"/>
+<circle cx="561" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="480" y="269.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">译文只读到当前位置</text>
+<text x="800" y="43.05" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#123345">交叉注意力</text>
+<rect x="719" y="68" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="743" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="774" y="68" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="798" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="829" y="68" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="853" cy="86" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="719" y="110" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="743" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="774" y="110" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="798" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="829" y="110" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="853" cy="128" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="719" y="152" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="743" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="774" y="152" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="798" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="829" y="152" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="853" cy="170" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="719" y="194" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="743" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="774" y="194" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="798" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="829" y="194" width="49" height="36" rx="3" fill="#B34812" stroke="none" stroke-width="1.5"/>
+<circle cx="853" cy="212" r="4" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="800" y="269.7" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="middle" fill="#455E6A">译文读取 3 个原词元</text>
+</svg>
